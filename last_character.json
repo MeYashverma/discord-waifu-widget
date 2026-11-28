@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jeanne:Bayonetta",
-  "lastName": "Jeanne",
-  "index": 260,
+  "lastId": "db:Jill Valentine:Resident Evil",
+  "lastName": "Jill Valentine",
+  "index": 230,
   "recent": [
+    "db:Jill Valentine:Resident Evil",
     "db:Jeanne:Bayonetta",
     "db:Nina Williams:Tekken",
     "db:Neliel Tu Odelschwanck:Bleach",
@@ -36,15 +37,14 @@
     "db:Sajuna Inui:My Dress-Up Darling",
     "db:Ashley Graham:Resident Evil 4",
     "db:Akeno Himejima:High School DxD",
-    "db:Morrigan Aensland:Darkstalkers",
-    "db:Mudrock:Arknights"
+    "db:Morrigan Aensland:Darkstalkers"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-28T00:51:43.857Z",
+  "updatedAt": "2026-11-28T14:46:10.484Z",
   "cached": {
     "character": {
-      "name": "Jeanne",
-      "source": "Bayonetta",
+      "name": "Jill Valentine",
+      "source": "Resident Evil",
       "universe": "GAME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jeanne:Bayonetta",
-      "nextIndex": 260
+      "globalId": "db:Jill Valentine:Resident Evil",
+      "nextIndex": 230
     },
     "meta": {
-      "source": "Bayonetta",
-      "fanbase": 231467,
-      "vibe": "CHAOTIC",
+      "source": "Resident Evil",
+      "fanbase": 233330,
+      "vibe": "INTENSE",
       "rating": "ICONIC",
       "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Character",
-      "description": "Race: Vampire Occupation: Chevalier , Bourreau A vampire who acts as the Cheval…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89836-xLr4mkxojjc3.png"
+      "blood": "B",
+      "bio": "Captain",
+      "description": "A member of S",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12664-eVuO8OpCf1EO.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576037843933855755/waifu-e6045378a725917caf1d2dab.png?ex=6b0b771f&is=6b0a259f&hm=c97a05b5c28b29594125477123f77d67888752b8af789f3b34463b845e3fc84a&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576247837119881409/waifu-d45bed1c61e9f38c11ae1778.png?ex=6b0c3ab1&is=6b0ae931&hm=cea6cd1968f943556d4e6fa31eae5cead9ddacf377ab9b088ea578e13f1bb826&"
   }
 }
