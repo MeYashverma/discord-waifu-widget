@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jill Valentine:Resident Evil",
-  "lastName": "Jill Valentine",
-  "index": 230,
+  "lastId": "db:Kanae Kocho:Demon Slayer",
+  "lastName": "Kanae Kocho",
+  "index": 118,
   "recent": [
+    "db:Kanae Kocho:Demon Slayer",
     "db:Jill Valentine:Resident Evil",
     "db:Jeanne:Bayonetta",
     "db:Nina Williams:Tekken",
@@ -36,36 +37,35 @@
     "db:Jinhsi:Wuthering Waves",
     "db:Sajuna Inui:My Dress-Up Darling",
     "db:Ashley Graham:Resident Evil 4",
-    "db:Akeno Himejima:High School DxD",
-    "db:Morrigan Aensland:Darkstalkers"
+    "db:Akeno Himejima:High School DxD"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-28T14:46:10.484Z",
+  "updatedAt": "2026-11-28T23:07:35.929Z",
   "cached": {
     "character": {
-      "name": "Jill Valentine",
-      "source": "Resident Evil",
-      "universe": "GAME",
+      "name": "Kanae Kocho",
+      "source": "Demon Slayer",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jill Valentine:Resident Evil",
-      "nextIndex": 230
+      "globalId": "db:Kanae Kocho:Demon Slayer",
+      "nextIndex": 118
     },
     "meta": {
-      "source": "Resident Evil",
-      "fanbase": 233330,
-      "vibe": "INTENSE",
-      "rating": "ICONIC",
-      "age": "Unknown",
-      "blood": "B",
-      "bio": "Captain",
-      "description": "A member of S",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12664-eVuO8OpCf1EO.png"
+      "source": "Demon Slayer",
+      "fanbase": 597658,
+      "vibe": "CONFIDENT",
+      "rating": "LEGENDARY",
+      "age": "17",
+      "blood": "Unknown",
+      "bio": "Character",
+      "description": "Kanae Kocho was a Demon Slayer and the late Flower Hashira",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139039-YmIZQzx1HdvY.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576247837119881409/waifu-d45bed1c61e9f38c11ae1778.png?ex=6b0c3ab1&is=6b0ae931&hm=cea6cd1968f943556d4e6fa31eae5cead9ddacf377ab9b088ea578e13f1bb826&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576374024756400320/waifu-bce7cb190abad01b7fede7b4.png?ex=6b0cb037&is=6b0b5eb7&hm=e00ee7617c2387ee311764e1f3b14983087e0fc6e9bb35e6982d920c5cfec603&"
   }
 }
