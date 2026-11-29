@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Kanae Kocho:Demon Slayer",
-  "lastName": "Kanae Kocho",
-  "index": 118,
+  "lastId": "db:Black Swan:Honkai Star Rail",
+  "lastName": "Black Swan",
+  "index": 22,
   "recent": [
+    "db:Black Swan:Honkai Star Rail",
     "db:Kanae Kocho:Demon Slayer",
     "db:Jill Valentine:Resident Evil",
     "db:Jeanne:Bayonetta",
@@ -36,36 +37,35 @@
     "db:Ravel Phenex:High School DxD",
     "db:Jinhsi:Wuthering Waves",
     "db:Sajuna Inui:My Dress-Up Darling",
-    "db:Ashley Graham:Resident Evil 4",
-    "db:Akeno Himejima:High School DxD"
+    "db:Ashley Graham:Resident Evil 4"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-28T23:07:35.929Z",
+  "updatedAt": "2026-11-29T04:42:18.863Z",
   "cached": {
     "character": {
-      "name": "Kanae Kocho",
-      "source": "Demon Slayer",
-      "universe": "ANIME",
+      "name": "Black Swan",
+      "source": "Honkai Star Rail",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Kanae Kocho:Demon Slayer",
-      "nextIndex": 118
+      "globalId": "db:Black Swan:Honkai Star Rail",
+      "nextIndex": 22
     },
     "meta": {
-      "source": "Demon Slayer",
-      "fanbase": 597658,
-      "vibe": "CONFIDENT",
-      "rating": "LEGENDARY",
-      "age": "17",
+      "source": "Honkai Star Rail",
+      "fanbase": 499513,
+      "vibe": "SEDUCTIVE",
+      "rating": "ELITE",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Kanae Kocho was a Demon Slayer and the late Flower Hashira",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139039-YmIZQzx1HdvY.png"
+      "description": "A Memokeeper of the Garden of Recollection",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b338163-qPEtar2vlX4a.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576374024756400320/waifu-bce7cb190abad01b7fede7b4.png?ex=6b0cb037&is=6b0b5eb7&hm=e00ee7617c2387ee311764e1f3b14983087e0fc6e9bb35e6982d920c5cfec603&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576458260247089232/waifu-c20638f212ae57bad8f897f8.png?ex=6b0cfeaa&is=6b0bad2a&hm=86a18c9a1ceb6f561aef64e6b74a8a1a992c3a1cbb10ae8f49e1d98f6e1d79ed&"
   }
 }
