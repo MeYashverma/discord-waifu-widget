@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Cammy White:Street Fighter",
-  "lastName": "Cammy White",
-  "index": 244,
+  "lastId": "db:C.C.:Code Geass",
+  "lastName": "C.C.",
+  "index": 187,
   "recent": [
+    "db:C.C.:Code Geass",
     "db:Cammy White:Street Fighter",
     "db:Black Swan:Honkai Star Rail",
     "db:Kanae Kocho:Demon Slayer",
@@ -36,36 +37,35 @@
     "db:Shinobu Kocho:Demon Slayer",
     "db:Reina Mishima:Tekken 8",
     "db:Ravel Phenex:High School DxD",
-    "db:Jinhsi:Wuthering Waves",
-    "db:Sajuna Inui:My Dress-Up Darling"
+    "db:Jinhsi:Wuthering Waves"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-29T14:46:41.058Z",
+  "updatedAt": "2026-11-29T23:31:08.838Z",
   "cached": {
     "character": {
-      "name": "Cammy White",
-      "source": "Street Fighter",
-      "universe": "GAME",
+      "name": "C.C.",
+      "source": "Code Geass",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Cammy White:Street Fighter",
-      "nextIndex": 244
+      "globalId": "db:C.C.:Code Geass",
+      "nextIndex": 187
     },
     "meta": {
-      "source": "Street Fighter",
-      "fanbase": 247153,
-      "vibe": "CHAOTIC",
-      "rating": "ICONIC",
+      "source": "Code Geass",
+      "fanbase": 181809,
+      "vibe": "DEADLY",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Soldier",
-      "description": "Shadaloo Cammy's early history is unknown; her first appearance in the Street F…",
-      "image": "https://media.kitsu.app/characters/images/11132/original.jpg"
+      "bio": "Knight",
+      "description": "Allegiance: The Black Knights C",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1111-UhmlFtRFrnWa.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576610352492191836/waifu-e6c74f359b675e308a465623.png?ex=6b0d8c50&is=6b0c3ad0&hm=b012f8ce631b0f72caf46f7b6c336ae551bd6f7b1942b3eeaed7982b03fad7a2&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576742338774958110/waifu-a86b6ddfd52583dea7e7ffac.png?ex=6b0e073c&is=6b0cb5bc&hm=b023615d00a3fc145c4cbc96dc64b1290896e89af868d7f4e7d8545fcdf8a2df&"
   }
 }
