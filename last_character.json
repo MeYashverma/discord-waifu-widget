@@ -1,8 +1,9 @@
 {
-  "lastId": "db:C.C.:Code Geass",
-  "lastName": "C.C.",
-  "index": 187,
+  "lastId": "db:Akeno Himejima:High School DxD",
+  "lastName": "Akeno Himejima",
+  "index": 90,
   "recent": [
+    "db:Akeno Himejima:High School DxD",
     "db:C.C.:Code Geass",
     "db:Cammy White:Street Fighter",
     "db:Black Swan:Honkai Star Rail",
@@ -36,15 +37,14 @@
     "db:Ann Takamaki:Persona 5",
     "db:Shinobu Kocho:Demon Slayer",
     "db:Reina Mishima:Tekken 8",
-    "db:Ravel Phenex:High School DxD",
-    "db:Jinhsi:Wuthering Waves"
+    "db:Ravel Phenex:High School DxD"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-29T23:31:08.838Z",
+  "updatedAt": "2026-11-30T05:15:38.573Z",
   "cached": {
     "character": {
-      "name": "C.C.",
-      "source": "Code Geass",
+      "name": "Akeno Himejima",
+      "source": "High School DxD",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:C.C.:Code Geass",
-      "nextIndex": 187
+      "globalId": "db:Akeno Himejima:High School DxD",
+      "nextIndex": 90
     },
     "meta": {
-      "source": "Code Geass",
-      "fanbase": 181809,
-      "vibe": "DEADLY",
-      "rating": "POPULAR",
+      "source": "High School DxD",
+      "fanbase": 256833,
+      "vibe": "LOYAL",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Knight",
-      "description": "Allegiance: The Black Knights C",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1111-UhmlFtRFrnWa.png"
+      "bio": "Devil",
+      "description": "Queen of Rias Gremory's peerage",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51347-YMb9fndAriXd.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576742338774958110/waifu-a86b6ddfd52583dea7e7ffac.png?ex=6b0e073c&is=6b0cb5bc&hm=b023615d00a3fc145c4cbc96dc64b1290896e89af868d7f4e7d8545fcdf8a2df&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576829035714191440/waifu-ed31759dab8b63ddeb9e7fed.png?ex=6b0e57fa&is=6b0d067a&hm=d56540413d30f657ec93c80b88be18a3710f7b7e83ffa4b6ac0cba669b3e879b&"
   }
 }
