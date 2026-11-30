@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Akeno Himejima:High School DxD",
-  "lastName": "Akeno Himejima",
-  "index": 90,
+  "lastId": "db:Shenhe:Genshin Impact",
+  "lastName": "Shenhe",
+  "index": 3,
   "recent": [
+    "db:Shenhe:Genshin Impact",
     "db:Akeno Himejima:High School DxD",
     "db:C.C.:Code Geass",
     "db:Cammy White:Street Fighter",
@@ -36,36 +37,35 @@
     "db:Aerith Gainsborough:Final Fantasy VII",
     "db:Ann Takamaki:Persona 5",
     "db:Shinobu Kocho:Demon Slayer",
-    "db:Reina Mishima:Tekken 8",
-    "db:Ravel Phenex:High School DxD"
+    "db:Reina Mishima:Tekken 8"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-30T05:15:38.573Z",
+  "updatedAt": "2026-11-30T17:50:33.587Z",
   "cached": {
     "character": {
-      "name": "Akeno Himejima",
-      "source": "High School DxD",
-      "universe": "ANIME",
+      "name": "Shenhe",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Akeno Himejima:High School DxD",
-      "nextIndex": 90
+      "globalId": "db:Shenhe:Genshin Impact",
+      "nextIndex": 3
     },
     "meta": {
-      "source": "High School DxD",
-      "fanbase": 256833,
-      "vibe": "LOYAL",
-      "rating": "ICONIC",
+      "source": "Genshin Impact",
+      "fanbase": 504624,
+      "vibe": "INTENSE",
+      "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Devil",
-      "description": "Queen of Rias Gremory's peerage",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51347-YMb9fndAriXd.png"
+      "bio": "Character",
+      "description": "An adepti disciple with a most unusual air about her",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383394-RZQwibNj4EnN.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1576829035714191440/waifu-ed31759dab8b63ddeb9e7fed.png?ex=6b0e57fa&is=6b0d067a&hm=d56540413d30f657ec93c80b88be18a3710f7b7e83ffa4b6ac0cba669b3e879b&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577019016453693584/waifu-18f2972feb3f928906683dcf.png?ex=6b0f08e9&is=6b0db769&hm=d8932caa81928113470351b184eea44ad618888962dc2782f5169796ad05d3b1&"
   }
 }
