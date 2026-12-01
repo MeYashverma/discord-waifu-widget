@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Shenhe:Genshin Impact",
-  "lastName": "Shenhe",
-  "index": 3,
+  "lastId": "db:Grace Howard:Zenless Zone Zero",
+  "lastName": "Grace Howard",
+  "index": 34,
   "recent": [
+    "db:Grace Howard:Zenless Zone Zero",
     "db:Shenhe:Genshin Impact",
     "db:Akeno Himejima:High School DxD",
     "db:C.C.:Code Geass",
@@ -36,15 +37,14 @@
     "db:Jingliu:Honkai Star Rail",
     "db:Aerith Gainsborough:Final Fantasy VII",
     "db:Ann Takamaki:Persona 5",
-    "db:Shinobu Kocho:Demon Slayer",
-    "db:Reina Mishima:Tekken 8"
+    "db:Shinobu Kocho:Demon Slayer"
   ],
   "provider": "database",
-  "updatedAt": "2026-11-30T17:50:33.587Z",
+  "updatedAt": "2026-12-01T08:10:05.849Z",
   "cached": {
     "character": {
-      "name": "Shenhe",
-      "source": "Genshin Impact",
+      "name": "Grace Howard",
+      "source": "Zenless Zone Zero",
       "universe": "GACHA",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Shenhe:Genshin Impact",
-      "nextIndex": 3
+      "globalId": "db:Grace Howard:Zenless Zone Zero",
+      "nextIndex": 34
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 504624,
-      "vibe": "INTENSE",
-      "rating": "LEGENDARY",
+      "source": "Zenless Zone Zero",
+      "fanbase": 243508,
+      "vibe": "WHOLESOME",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "An adepti disciple with a most unusual air about her",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383394-RZQwibNj4EnN.jpg"
+      "description": "Grace is 26 when the story starts",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/40701.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577019016453693584/waifu-18f2972feb3f928906683dcf.png?ex=6b0f08e9&is=6b0db769&hm=d8932caa81928113470351b184eea44ad618888962dc2782f5169796ad05d3b1&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577235326194163732/waifu-c150cafb7fc1cb78b40a76b9.png?ex=6b0fd25d&is=6b0e80dd&hm=c52847d8fba125e248eb8d30056e3744cc6deb4efd2cbc33e4f6499cd555ef7e&"
   }
 }
