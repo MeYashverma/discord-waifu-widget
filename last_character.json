@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Grace Howard:Zenless Zone Zero",
-  "lastName": "Grace Howard",
-  "index": 34,
+  "lastId": "db:Ikuno:Darling in the Franxx",
+  "lastName": "Ikuno",
+  "index": 146,
   "recent": [
+    "db:Ikuno:Darling in the Franxx",
     "db:Grace Howard:Zenless Zone Zero",
     "db:Shenhe:Genshin Impact",
     "db:Akeno Himejima:High School DxD",
@@ -36,36 +37,35 @@
     "db:Samus Aran:Metroid",
     "db:Jingliu:Honkai Star Rail",
     "db:Aerith Gainsborough:Final Fantasy VII",
-    "db:Ann Takamaki:Persona 5",
-    "db:Shinobu Kocho:Demon Slayer"
+    "db:Ann Takamaki:Persona 5"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-01T08:10:05.849Z",
+  "updatedAt": "2026-12-02T09:47:46.084Z",
   "cached": {
     "character": {
-      "name": "Grace Howard",
-      "source": "Zenless Zone Zero",
-      "universe": "GACHA",
+      "name": "Ikuno",
+      "source": "Darling in the Franxx",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Grace Howard:Zenless Zone Zero",
-      "nextIndex": 34
+      "globalId": "db:Ikuno:Darling in the Franxx",
+      "nextIndex": 146
     },
     "meta": {
-      "source": "Zenless Zone Zero",
-      "fanbase": 243508,
-      "vibe": "WHOLESOME",
-      "rating": "ICONIC",
-      "age": "Unknown",
+      "source": "Darling in the Franxx",
+      "fanbase": 186437,
+      "vibe": "DEADLY",
+      "rating": "POPULAR",
+      "age": "23",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Grace is 26 when the story starts",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/40701.jpg"
+      "description": "She's the main character's \"weird\" neighbour whom he keeps a big secret that ca…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/41564.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577235326194163732/waifu-c150cafb7fc1cb78b40a76b9.png?ex=6b0fd25d&is=6b0e80dd&hm=c52847d8fba125e248eb8d30056e3744cc6deb4efd2cbc33e4f6499cd555ef7e&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577622293020942356/waifu-69e60c3db6275b34416999b1.png?ex=6b113ac1&is=6b0fe941&hm=0180eb7e56c596ff0f7945b747102861097a8f89cf3ffb62d1459de6a2516054&"
   }
 }
