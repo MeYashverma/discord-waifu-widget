@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ikuno:Darling in the Franxx",
-  "lastName": "Ikuno",
-  "index": 146,
+  "lastId": "db:Selena:Punishing Gray Raven",
+  "lastName": "Selena",
+  "index": 294,
   "recent": [
+    "db:Selena:Punishing Gray Raven",
     "db:Ikuno:Darling in the Franxx",
     "db:Grace Howard:Zenless Zone Zero",
     "db:Shenhe:Genshin Impact",
@@ -36,36 +37,35 @@
     "db:Bronya:Honkai Star Rail",
     "db:Samus Aran:Metroid",
     "db:Jingliu:Honkai Star Rail",
-    "db:Aerith Gainsborough:Final Fantasy VII",
-    "db:Ann Takamaki:Persona 5"
+    "db:Aerith Gainsborough:Final Fantasy VII"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-02T09:47:46.084Z",
+  "updatedAt": "2026-12-03T14:10:12.715Z",
   "cached": {
     "character": {
-      "name": "Ikuno",
-      "source": "Darling in the Franxx",
-      "universe": "ANIME",
+      "name": "Selena",
+      "source": "Punishing Gray Raven",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ikuno:Darling in the Franxx",
-      "nextIndex": 146
+      "globalId": "db:Selena:Punishing Gray Raven",
+      "nextIndex": 294
     },
     "meta": {
-      "source": "Darling in the Franxx",
-      "fanbase": 186437,
-      "vibe": "DEADLY",
+      "source": "Punishing Gray Raven",
+      "fanbase": 194779,
+      "vibe": "PLAYFUL",
       "rating": "POPULAR",
-      "age": "23",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "She's the main character's \"weird\" neighbour whom he keeps a big secret that ca…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/41564.jpg"
+      "description": "Sid's female partner for the tournament",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b283226-fFREv59LNudw.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1577622293020942356/waifu-69e60c3db6275b34416999b1.png?ex=6b113ac1&is=6b0fe941&hm=0180eb7e56c596ff0f7945b747102861097a8f89cf3ffb62d1459de6a2516054&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578050716684132413/waifu-ec504795944d48fbb724ebd3.png?ex=6b12c9c1&is=6b117841&hm=672b0cccdaa2743927920fb350bbcb3b085009adce27a37eb9d01a9111827306&"
   }
 }
