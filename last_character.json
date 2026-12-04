@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Selena:Punishing Gray Raven",
-  "lastName": "Selena",
-  "index": 294,
+  "lastId": "db:Ashley Graham:Resident Evil 4",
+  "lastName": "Ashley Graham",
+  "index": 234,
   "recent": [
+    "db:Ashley Graham:Resident Evil 4",
     "db:Selena:Punishing Gray Raven",
     "db:Ikuno:Darling in the Franxx",
     "db:Grace Howard:Zenless Zone Zero",
@@ -36,36 +37,35 @@
     "db:Reze:Chainsaw Man",
     "db:Bronya:Honkai Star Rail",
     "db:Samus Aran:Metroid",
-    "db:Jingliu:Honkai Star Rail",
-    "db:Aerith Gainsborough:Final Fantasy VII"
+    "db:Jingliu:Honkai Star Rail"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-03T14:10:12.715Z",
+  "updatedAt": "2026-12-04T09:24:14.318Z",
   "cached": {
     "character": {
-      "name": "Selena",
-      "source": "Punishing Gray Raven",
-      "universe": "GACHA",
+      "name": "Ashley Graham",
+      "source": "Resident Evil 4",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Selena:Punishing Gray Raven",
-      "nextIndex": 294
+      "globalId": "db:Ashley Graham:Resident Evil 4",
+      "nextIndex": 234
     },
     "meta": {
-      "source": "Punishing Gray Raven",
-      "fanbase": 194779,
-      "vibe": "PLAYFUL",
-      "rating": "POPULAR",
+      "source": "Resident Evil 4",
+      "fanbase": 261743,
+      "vibe": "TSUNDERE",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Sid's female partner for the tournament",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b283226-fFREv59LNudw.png"
+      "description": "Ashley is the daughter of former US President Graham",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b146257-7kTBSqPrmggV.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578050716684132413/waifu-ec504795944d48fbb724ebd3.png?ex=6b12c9c1&is=6b117841&hm=672b0cccdaa2743927920fb350bbcb3b085009adce27a37eb9d01a9111827306&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578341145535193198/waifu-79602d54d5ba40f56566b81f.png?ex=6b13d83d&is=6b1286bd&hm=b86e1874358514bdb5e6defbec1d5b90edb225c7abd25b35737d2826cab5fe26&"
   }
 }
