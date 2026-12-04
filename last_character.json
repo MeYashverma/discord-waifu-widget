@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ashley Graham:Resident Evil 4",
-  "lastName": "Ashley Graham",
-  "index": 234,
+  "lastId": "db:Irene Belserion:Fairy Tail",
+  "lastName": "Irene Belserion",
+  "index": 113,
   "recent": [
+    "db:Irene Belserion:Fairy Tail",
     "db:Ashley Graham:Resident Evil 4",
     "db:Selena:Punishing Gray Raven",
     "db:Ikuno:Darling in the Franxx",
@@ -36,36 +37,35 @@
     "db:Najenda:Akame ga Kill!",
     "db:Reze:Chainsaw Man",
     "db:Bronya:Honkai Star Rail",
-    "db:Samus Aran:Metroid",
-    "db:Jingliu:Honkai Star Rail"
+    "db:Samus Aran:Metroid"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-04T09:24:14.318Z",
+  "updatedAt": "2026-12-04T20:05:53.605Z",
   "cached": {
     "character": {
-      "name": "Ashley Graham",
-      "source": "Resident Evil 4",
-      "universe": "GAME",
+      "name": "Irene Belserion",
+      "source": "Fairy Tail",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ashley Graham:Resident Evil 4",
-      "nextIndex": 234
+      "globalId": "db:Irene Belserion:Fairy Tail",
+      "nextIndex": 113
     },
     "meta": {
-      "source": "Resident Evil 4",
-      "fanbase": 261743,
-      "vibe": "TSUNDERE",
+      "source": "Fairy Tail",
+      "fanbase": 228826,
+      "vibe": "MYSTERIOUS",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Ashley is the daughter of former US President Graham",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b146257-7kTBSqPrmggV.png"
+      "description": "Four hundred years ago, Irene was a kind individual, having undergone political…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129635-5Gq5tyFpjI00.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578341145535193198/waifu-79602d54d5ba40f56566b81f.png?ex=6b13d83d&is=6b1286bd&hm=b86e1874358514bdb5e6defbec1d5b90edb225c7abd25b35737d2826cab5fe26&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578502625928806460/waifu-7f9dfc7947b0bef756e45c72.png?ex=6b146ea1&is=6b131d21&hm=95e066221d268484f3ec7e6b29bb11fa78cff0f7e2b3982ec1922cc339f459cf&"
   }
 }
