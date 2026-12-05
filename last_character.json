@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Dorio:Cyberpunk Edgerunners",
-  "lastName": "Dorio",
-  "index": 257,
+  "lastId": "db:Cereza:Bayonetta Origins",
+  "lastName": "Cereza",
+  "index": 261,
   "recent": [
+    "db:Cereza:Bayonetta Origins",
     "db:Dorio:Cyberpunk Edgerunners",
     "db:Rosanna:Nikke",
     "db:Irene Belserion:Fairy Tail",
@@ -36,36 +37,35 @@
     "db:Clorinde:Genshin Impact",
     "db:Ryuko Matoi:Kill la Kill",
     "db:Roccia:Wuthering Waves",
-    "db:Najenda:Akame ga Kill!",
-    "db:Reze:Chainsaw Man"
+    "db:Najenda:Akame ga Kill!"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-05T14:55:37.203Z",
+  "updatedAt": "2026-12-05T23:37:48.183Z",
   "cached": {
     "character": {
-      "name": "Dorio",
-      "source": "Cyberpunk Edgerunners",
-      "universe": "ANIME",
+      "name": "Cereza",
+      "source": "Bayonetta Origins",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Dorio:Cyberpunk Edgerunners",
-      "nextIndex": 257
+      "globalId": "db:Cereza:Bayonetta Origins",
+      "nextIndex": 261
     },
     "meta": {
-      "source": "Cyberpunk Edgerunners",
-      "fanbase": 237533,
-      "vibe": "ROYAL",
-      "rating": "ICONIC",
-      "age": "30s",
+      "source": "Bayonetta Origins",
+      "fanbase": 200895,
+      "vibe": "TSUNDERE",
+      "rating": "POPULAR",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Dorio is a veteran edgerunner and Maine's right-hand",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b284160-pfwyNhxrsZOP.png"
+      "description": "Cereza is the time-displaced young girl",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219274-P9RmNHp3VJTO.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578786929779154975/waifu-08a3e7511ac0fdfe58dfbbde.png?ex=6b157768&is=6b1425e8&hm=4ddfaec1aa0c483ac5a21d4402ab6e816d8394c2355b51a01859da9e88f0c22c&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578918341823832124/waifu-57f24d98f571a396cd958eb3.png?ex=6b15f1cb&is=6b14a04b&hm=83977899d90da225fa78bf9de424f2fe06eb256db3315938581614a051a85135&"
   }
 }
