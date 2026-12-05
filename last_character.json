@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Rosanna:Nikke",
-  "lastName": "Rosanna",
-  "index": 62,
+  "lastId": "db:Dorio:Cyberpunk Edgerunners",
+  "lastName": "Dorio",
+  "index": 257,
   "recent": [
+    "db:Dorio:Cyberpunk Edgerunners",
     "db:Rosanna:Nikke",
     "db:Irene Belserion:Fairy Tail",
     "db:Ashley Graham:Resident Evil 4",
@@ -36,36 +37,35 @@
     "db:Ryuko Matoi:Kill la Kill",
     "db:Roccia:Wuthering Waves",
     "db:Najenda:Akame ga Kill!",
-    "db:Reze:Chainsaw Man",
-    "db:Bronya:Honkai Star Rail"
+    "db:Reze:Chainsaw Man"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-05T05:18:13.326Z",
+  "updatedAt": "2026-12-05T14:55:37.203Z",
   "cached": {
     "character": {
-      "name": "Rosanna",
-      "source": "Nikke",
-      "universe": "GACHA",
+      "name": "Dorio",
+      "source": "Cyberpunk Edgerunners",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Rosanna:Nikke",
-      "nextIndex": 62
+      "globalId": "db:Dorio:Cyberpunk Edgerunners",
+      "nextIndex": 257
     },
     "meta": {
-      "source": "Nikke",
-      "fanbase": 206537,
-      "vibe": "PLAYFUL",
-      "rating": "POPULAR",
-      "age": "Unknown",
+      "source": "Cyberpunk Edgerunners",
+      "fanbase": 237533,
+      "vibe": "ROYAL",
+      "rating": "ICONIC",
+      "age": "30s",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Sawawa is Hiro's older sister, and presumably his only relative, as she was the…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/7402.jpg"
+      "description": "Dorio is a veteran edgerunner and Maine's right-hand",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b284160-pfwyNhxrsZOP.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578641624123052173/waifu-ca0bd0bd55b71494f2c9b354.png?ex=6b14f014&is=6b139e94&hm=94ee581c7acec204d692abf8bf804679ef98fac9c7fccb4c9f4db592be358251&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578786929779154975/waifu-08a3e7511ac0fdfe58dfbbde.png?ex=6b157768&is=6b1425e8&hm=4ddfaec1aa0c483ac5a21d4402ab6e816d8394c2355b51a01859da9e88f0c22c&"
   }
 }
