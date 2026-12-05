@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Irene Belserion:Fairy Tail",
-  "lastName": "Irene Belserion",
-  "index": 113,
+  "lastId": "db:Rosanna:Nikke",
+  "lastName": "Rosanna",
+  "index": 62,
   "recent": [
+    "db:Rosanna:Nikke",
     "db:Irene Belserion:Fairy Tail",
     "db:Ashley Graham:Resident Evil 4",
     "db:Selena:Punishing Gray Raven",
@@ -36,36 +37,35 @@
     "db:Roccia:Wuthering Waves",
     "db:Najenda:Akame ga Kill!",
     "db:Reze:Chainsaw Man",
-    "db:Bronya:Honkai Star Rail",
-    "db:Samus Aran:Metroid"
+    "db:Bronya:Honkai Star Rail"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-04T20:05:53.605Z",
+  "updatedAt": "2026-12-05T05:18:13.326Z",
   "cached": {
     "character": {
-      "name": "Irene Belserion",
-      "source": "Fairy Tail",
-      "universe": "ANIME",
+      "name": "Rosanna",
+      "source": "Nikke",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Irene Belserion:Fairy Tail",
-      "nextIndex": 113
+      "globalId": "db:Rosanna:Nikke",
+      "nextIndex": 62
     },
     "meta": {
-      "source": "Fairy Tail",
-      "fanbase": 228826,
-      "vibe": "MYSTERIOUS",
-      "rating": "ICONIC",
+      "source": "Nikke",
+      "fanbase": 206537,
+      "vibe": "PLAYFUL",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Four hundred years ago, Irene was a kind individual, having undergone political…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129635-5Gq5tyFpjI00.jpg"
+      "description": "Sawawa is Hiro's older sister, and presumably his only relative, as she was the…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/7402.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578502625928806460/waifu-7f9dfc7947b0bef756e45c72.png?ex=6b146ea1&is=6b131d21&hm=95e066221d268484f3ec7e6b29bb11fa78cff0f7e2b3982ec1922cc339f459cf&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578641624123052173/waifu-ca0bd0bd55b71494f2c9b354.png?ex=6b14f014&is=6b139e94&hm=94ee581c7acec204d692abf8bf804679ef98fac9c7fccb4c9f4db592be358251&"
   }
 }
