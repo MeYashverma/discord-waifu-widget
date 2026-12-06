@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Cereza:Bayonetta Origins",
-  "lastName": "Cereza",
-  "index": 261,
+  "lastId": "db:Xianyun:Genshin Impact",
+  "lastName": "Xianyun",
+  "index": 15,
   "recent": [
+    "db:Xianyun:Genshin Impact",
     "db:Cereza:Bayonetta Origins",
     "db:Dorio:Cyberpunk Edgerunners",
     "db:Rosanna:Nikke",
@@ -36,36 +37,35 @@
     "db:Aura Bella Fiora:Overlord",
     "db:Clorinde:Genshin Impact",
     "db:Ryuko Matoi:Kill la Kill",
-    "db:Roccia:Wuthering Waves",
-    "db:Najenda:Akame ga Kill!"
+    "db:Roccia:Wuthering Waves"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-05T23:37:48.183Z",
+  "updatedAt": "2026-12-06T04:55:57.147Z",
   "cached": {
     "character": {
-      "name": "Cereza",
-      "source": "Bayonetta Origins",
-      "universe": "GAME",
+      "name": "Xianyun",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Cereza:Bayonetta Origins",
-      "nextIndex": 261
+      "globalId": "db:Xianyun:Genshin Impact",
+      "nextIndex": 15
     },
     "meta": {
-      "source": "Bayonetta Origins",
-      "fanbase": 200895,
+      "source": "Genshin Impact",
+      "fanbase": 565567,
       "vibe": "TSUNDERE",
-      "rating": "POPULAR",
+      "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Cereza is the time-displaced young girl",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219274-P9RmNHp3VJTO.png"
+      "description": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383393-6PKGZVAq8ac5.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578918341823832124/waifu-57f24d98f571a396cd958eb3.png?ex=6b15f1cb&is=6b14a04b&hm=83977899d90da225fa78bf9de424f2fe06eb256db3315938581614a051a85135&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578998405475074138/waifu-e0dc8f1d4e275b88b7461d47.png?ex=6b163c5c&is=6b14eadc&hm=7f32be3b45e4ec65d1a786fff4b221104e00a4c13c11a2ba8e896675e42813e9&"
   }
 }
