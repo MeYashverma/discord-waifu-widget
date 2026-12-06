@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Xianyun:Genshin Impact",
-  "lastName": "Xianyun",
-  "index": 15,
+  "lastId": "db:Akame:Akame ga Kill!",
+  "lastName": "Akame",
+  "index": 159,
   "recent": [
+    "db:Akame:Akame ga Kill!",
     "db:Xianyun:Genshin Impact",
     "db:Cereza:Bayonetta Origins",
     "db:Dorio:Cyberpunk Edgerunners",
@@ -36,36 +37,35 @@
     "db:Peach:Super Mario",
     "db:Aura Bella Fiora:Overlord",
     "db:Clorinde:Genshin Impact",
-    "db:Ryuko Matoi:Kill la Kill",
-    "db:Roccia:Wuthering Waves"
+    "db:Ryuko Matoi:Kill la Kill"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-06T04:55:57.147Z",
+  "updatedAt": "2026-12-06T14:54:12.176Z",
   "cached": {
     "character": {
-      "name": "Xianyun",
-      "source": "Genshin Impact",
-      "universe": "GACHA",
+      "name": "Akame",
+      "source": "Akame ga Kill!",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Xianyun:Genshin Impact",
-      "nextIndex": 15
+      "globalId": "db:Akame:Akame ga Kill!",
+      "nextIndex": 159
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 565567,
-      "vibe": "TSUNDERE",
-      "rating": "LEGENDARY",
+      "source": "Akame ga Kill!",
+      "fanbase": 218820,
+      "vibe": "ELEGANT",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383393-6PKGZVAq8ac5.png"
+      "bio": "Assassin",
+      "description": "Akame is one of the members of the Assassin's group, Night Raid",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1578998405475074138/waifu-e0dc8f1d4e275b88b7461d47.png?ex=6b163c5c&is=6b14eadc&hm=7f32be3b45e4ec65d1a786fff4b221104e00a4c13c11a2ba8e896675e42813e9&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579148962286534697/waifu-d0d27c51088b43b51c6195fa.png?ex=6b16c893&is=6b157713&hm=3b54e6f755e7f4348c9c5363bac6e9acf24a75fb09253bcc877cffb55e01b5b7&"
   }
 }
