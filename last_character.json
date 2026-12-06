@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Akame:Akame ga Kill!",
-  "lastName": "Akame",
-  "index": 159,
+  "lastId": "db:Makoto Niijima:Persona 5",
+  "lastName": "Makoto Niijima",
+  "index": 223,
   "recent": [
+    "db:Makoto Niijima:Persona 5",
     "db:Akame:Akame ga Kill!",
     "db:Xianyun:Genshin Impact",
     "db:Cereza:Bayonetta Origins",
@@ -36,36 +37,35 @@
     "db:Anis:Nikke",
     "db:Peach:Super Mario",
     "db:Aura Bella Fiora:Overlord",
-    "db:Clorinde:Genshin Impact",
-    "db:Ryuko Matoi:Kill la Kill"
+    "db:Clorinde:Genshin Impact"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-06T14:54:12.176Z",
+  "updatedAt": "2026-12-06T23:45:17.921Z",
   "cached": {
     "character": {
-      "name": "Akame",
-      "source": "Akame ga Kill!",
-      "universe": "ANIME",
+      "name": "Makoto Niijima",
+      "source": "Persona 5",
+      "universe": "JRPG",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Akame:Akame ga Kill!",
-      "nextIndex": 159
+      "globalId": "db:Makoto Niijima:Persona 5",
+      "nextIndex": 223
     },
     "meta": {
-      "source": "Akame ga Kill!",
-      "fanbase": 218820,
-      "vibe": "ELEGANT",
-      "rating": "POPULAR",
+      "source": "Persona 5",
+      "fanbase": 404322,
+      "vibe": "YANDERE",
+      "rating": "ELITE",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Assassin",
-      "description": "Akame is one of the members of the Assassin's group, Night Raid",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
+      "bio": "Phantom Thief",
+      "description": "Student council president",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b122977-6OaO4teZ9qKT.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579148962286534697/waifu-d0d27c51088b43b51c6195fa.png?ex=6b16c893&is=6b157713&hm=3b54e6f755e7f4348c9c5363bac6e9acf24a75fb09253bcc877cffb55e01b5b7&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579282616681504778/waifu-24484c9719235a39dec3cfb7.png?ex=6b17450d&is=6b15f38d&hm=d285c0658b397eac6350e81ca9445076a11ce095d6716fc8ea4a53d2eb7b129a&"
   }
 }
