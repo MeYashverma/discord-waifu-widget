@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jane Doe:Zenless Zone Zero",
-  "lastName": "Jane Doe",
-  "index": 31,
+  "lastId": "db:Rosa:Bayonetta",
+  "lastName": "Rosa",
+  "index": 262,
   "recent": [
+    "db:Rosa:Bayonetta",
     "db:Jane Doe:Zenless Zone Zero",
     "db:Makoto Niijima:Persona 5",
     "db:Akame:Akame ga Kill!",
@@ -36,36 +37,35 @@
     "db:Yinlin:Wuthering Waves",
     "db:Mukuro Hoshimiya:Date A Live",
     "db:Anis:Nikke",
-    "db:Peach:Super Mario",
-    "db:Aura Bella Fiora:Overlord"
+    "db:Peach:Super Mario"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-07T05:18:41.328Z",
+  "updatedAt": "2026-12-07T17:55:43.133Z",
   "cached": {
     "character": {
-      "name": "Jane Doe",
-      "source": "Zenless Zone Zero",
-      "universe": "GACHA",
+      "name": "Rosa",
+      "source": "Bayonetta",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jane Doe:Zenless Zone Zero",
-      "nextIndex": 31
+      "globalId": "db:Rosa:Bayonetta",
+      "nextIndex": 262
     },
     "meta": {
-      "source": "Zenless Zone Zero",
-      "fanbase": 217259,
-      "vibe": "ROYAL",
+      "source": "Bayonetta",
+      "fanbase": 204683,
+      "vibe": "SEDUCTIVE",
       "rating": "POPULAR",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Character",
-      "description": "A former playmate of Tar-chan's and now his wife, when she was 17 she traveled …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383124-n7JOskceieWp.png"
+      "age": "15-29",
+      "blood": "A",
+      "bio": "Mage",
+      "description": "Race: Human Zanpakutou: Relatives: , , and Ichigo Kurosaki is an orange haired …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579366517387174031/waifu-cb7053f8d86df28a798e1717.png?ex=6b179330&is=6b1641b0&hm=54bdc5a9fd6029c55af3798bcc9c5e75206ee378e88d622ad8dba2c654b15ac5&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579557029603836024/waifu-2edf87f59661c10a16bc88cb.png?ex=6b18449e&is=6b16f31e&hm=630182b5f8577dc46d0e561c431cfbda893907e8de1728abca69f5d079c2c78a&"
   }
 }
