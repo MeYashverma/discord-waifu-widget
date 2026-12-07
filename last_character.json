@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Makoto Niijima:Persona 5",
-  "lastName": "Makoto Niijima",
-  "index": 223,
+  "lastId": "db:Jane Doe:Zenless Zone Zero",
+  "lastName": "Jane Doe",
+  "index": 31,
   "recent": [
+    "db:Jane Doe:Zenless Zone Zero",
     "db:Makoto Niijima:Persona 5",
     "db:Akame:Akame ga Kill!",
     "db:Xianyun:Genshin Impact",
@@ -36,36 +37,35 @@
     "db:Mukuro Hoshimiya:Date A Live",
     "db:Anis:Nikke",
     "db:Peach:Super Mario",
-    "db:Aura Bella Fiora:Overlord",
-    "db:Clorinde:Genshin Impact"
+    "db:Aura Bella Fiora:Overlord"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-06T23:45:17.921Z",
+  "updatedAt": "2026-12-07T05:18:41.328Z",
   "cached": {
     "character": {
-      "name": "Makoto Niijima",
-      "source": "Persona 5",
-      "universe": "JRPG",
+      "name": "Jane Doe",
+      "source": "Zenless Zone Zero",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Makoto Niijima:Persona 5",
-      "nextIndex": 223
+      "globalId": "db:Jane Doe:Zenless Zone Zero",
+      "nextIndex": 31
     },
     "meta": {
-      "source": "Persona 5",
-      "fanbase": 404322,
-      "vibe": "YANDERE",
-      "rating": "ELITE",
+      "source": "Zenless Zone Zero",
+      "fanbase": 217259,
+      "vibe": "ROYAL",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Phantom Thief",
-      "description": "Student council president",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b122977-6OaO4teZ9qKT.jpg"
+      "bio": "Character",
+      "description": "A former playmate of Tar-chan's and now his wife, when she was 17 she traveled …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383124-n7JOskceieWp.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579282616681504778/waifu-24484c9719235a39dec3cfb7.png?ex=6b17450d&is=6b15f38d&hm=d285c0658b397eac6350e81ca9445076a11ce095d6716fc8ea4a53d2eb7b129a&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579366517387174031/waifu-cb7053f8d86df28a798e1717.png?ex=6b179330&is=6b1641b0&hm=54bdc5a9fd6029c55af3798bcc9c5e75206ee378e88d622ad8dba2c654b15ac5&"
   }
 }
