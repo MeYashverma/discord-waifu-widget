@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Taoqi:Wuthering Waves",
-  "lastName": "Taoqi",
-  "index": 45,
+  "lastId": "db:Bronya:Honkai Star Rail",
+  "lastName": "Bronya",
+  "index": 28,
   "recent": [
+    "db:Bronya:Honkai Star Rail",
     "db:Taoqi:Wuthering Waves",
     "db:Rosa:Bayonetta",
     "db:Jane Doe:Zenless Zone Zero",
@@ -36,15 +37,14 @@
     "db:Misa Amane:Death Note",
     "db:Zero Two:Darling in the Franxx",
     "db:Yinlin:Wuthering Waves",
-    "db:Mukuro Hoshimiya:Date A Live",
-    "db:Anis:Nikke"
+    "db:Mukuro Hoshimiya:Date A Live"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-08T05:55:32.468Z",
+  "updatedAt": "2026-12-08T17:29:08.168Z",
   "cached": {
     "character": {
-      "name": "Taoqi",
-      "source": "Wuthering Waves",
+      "name": "Bronya",
+      "source": "Honkai Star Rail",
       "universe": "GACHA",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Taoqi:Wuthering Waves",
-      "nextIndex": 45
+      "globalId": "db:Bronya:Honkai Star Rail",
+      "nextIndex": 28
     },
     "meta": {
-      "source": "Wuthering Waves",
-      "fanbase": 233068,
-      "vibe": "WHOLESOME",
-      "rating": "ICONIC",
-      "age": "Unknown",
+      "source": "Honkai Star Rail",
+      "fanbase": 423520,
+      "vibe": "ELEGANT",
+      "rating": "ELITE",
+      "age": "14-",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "Taoqi from Wuthering Waves",
-      "image": "https://media.kitsu.app/characters/images/63519/original.jpg"
+      "bio": "Student",
+      "description": "cm Bronya is a high-performance cyborg without emotions, who was raised to be a…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b142948-zL7OwNQIffj8.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579738178858786846/waifu-3417fe2508fc690967adee12.png?ex=6b18ed53&is=6b179bd3&hm=2df5df6da354588a03fb7650966e4e8289ba281c62706a255509790be4b738fe&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579912727915405332/waifu-89e0b2cd16b563ce39a7818e.png?ex=6b198fe3&is=6b183e63&hm=592c9219096095b1762fa8126c6aaedb90d975a16d796dac01bab10da5642108&"
   }
 }
