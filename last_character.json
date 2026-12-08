@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Rosa:Bayonetta",
-  "lastName": "Rosa",
-  "index": 262,
+  "lastId": "db:Taoqi:Wuthering Waves",
+  "lastName": "Taoqi",
+  "index": 45,
   "recent": [
+    "db:Taoqi:Wuthering Waves",
     "db:Rosa:Bayonetta",
     "db:Jane Doe:Zenless Zone Zero",
     "db:Makoto Niijima:Persona 5",
@@ -36,36 +37,35 @@
     "db:Zero Two:Darling in the Franxx",
     "db:Yinlin:Wuthering Waves",
     "db:Mukuro Hoshimiya:Date A Live",
-    "db:Anis:Nikke",
-    "db:Peach:Super Mario"
+    "db:Anis:Nikke"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-07T17:55:43.133Z",
+  "updatedAt": "2026-12-08T05:55:32.468Z",
   "cached": {
     "character": {
-      "name": "Rosa",
-      "source": "Bayonetta",
-      "universe": "GAME",
+      "name": "Taoqi",
+      "source": "Wuthering Waves",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Rosa:Bayonetta",
-      "nextIndex": 262
+      "globalId": "db:Taoqi:Wuthering Waves",
+      "nextIndex": 45
     },
     "meta": {
-      "source": "Bayonetta",
-      "fanbase": 204683,
-      "vibe": "SEDUCTIVE",
-      "rating": "POPULAR",
-      "age": "15-29",
-      "blood": "A",
-      "bio": "Mage",
-      "description": "Race: Human Zanpakutou: Relatives: , , and Ichigo Kurosaki is an orange haired …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
+      "source": "Wuthering Waves",
+      "fanbase": 233068,
+      "vibe": "WHOLESOME",
+      "rating": "ICONIC",
+      "age": "Unknown",
+      "blood": "Unknown",
+      "bio": "Character",
+      "description": "Taoqi from Wuthering Waves",
+      "image": "https://media.kitsu.app/characters/images/63519/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579557029603836024/waifu-2edf87f59661c10a16bc88cb.png?ex=6b18449e&is=6b16f31e&hm=630182b5f8577dc46d0e561c431cfbda893907e8de1728abca69f5d079c2c78a&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1579738178858786846/waifu-3417fe2508fc690967adee12.png?ex=6b18ed53&is=6b179bd3&hm=2df5df6da354588a03fb7650966e4e8289ba281c62706a255509790be4b738fe&"
   }
 }
