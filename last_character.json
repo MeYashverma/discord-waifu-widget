@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Konan:Naruto",
-  "lastName": "Konan",
-  "index": 177,
+  "lastId": "db:Crusch Karsten:Re:Zero",
+  "lastName": "Crusch Karsten",
+  "index": 85,
   "recent": [
+    "db:Crusch Karsten:Re:Zero",
     "db:Konan:Naruto",
     "db:Irelia:League of Legends",
     "db:Utahime Iori:Jujutsu Kaisen",
@@ -36,15 +37,14 @@
     "db:Rukia Kuchiki:Bleach",
     "db:Encore:Wuthering Waves",
     "db:Chun-Li:Street Fighter",
-    "db:Sanhua:Wuthering Waves",
-    "db:Satella:Re:Zero"
+    "db:Sanhua:Wuthering Waves"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-12T04:49:04.211Z",
+  "updatedAt": "2026-12-12T21:17:51.285Z",
   "cached": {
     "character": {
-      "name": "Konan",
-      "source": "Naruto",
+      "name": "Crusch Karsten",
+      "source": "Re:Zero",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Konan:Naruto",
-      "nextIndex": 177
+      "globalId": "db:Crusch Karsten:Re:Zero",
+      "nextIndex": 85
     },
     "meta": {
-      "source": "Naruto",
-      "fanbase": 531167,
-      "vibe": "LOYAL",
-      "rating": "LEGENDARY",
-      "age": "35",
-      "blood": "O",
-      "bio": "Character",
-      "description": "Konan is the partner of the Akatsuki leader, , and the only female ninja in Aka…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/3179-YVD5zJSYrnPg.jpg"
+      "source": "Re:Zero",
+      "fanbase": 250412,
+      "vibe": "INTENSE",
+      "rating": "ICONIC",
+      "age": "20",
+      "blood": "Unknown",
+      "bio": "Soldier",
+      "description": "Crusch Karsten is the Matriarch of House Karsten and a candidate to become the …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90185-FR9JHyNe5038.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581171002719608832/waifu-738df9083fa04a36b986fbee.png?ex=6b1e23bf&is=6b1cd23f&hm=9e23de32b6c255031a52d99c44941e665320a0828881098bec0b30741db42bab&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581419838050664569/waifu-cabbe95ce713429f4c7d1406.png?ex=6b1f0b7e&is=6b1db9fe&hm=f4c98770f299814ba43f1597117baac707edb694fa5258eb23dd7d7abe2afc31&"
   }
 }
