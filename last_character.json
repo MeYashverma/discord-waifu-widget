@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Irelia:League of Legends",
-  "lastName": "Irelia",
-  "index": 242,
+  "lastId": "db:Konan:Naruto",
+  "lastName": "Konan",
+  "index": 177,
   "recent": [
+    "db:Konan:Naruto",
     "db:Irelia:League of Legends",
     "db:Utahime Iori:Jujutsu Kaisen",
     "db:Belfast:Azur Lane",
@@ -36,36 +37,35 @@
     "db:Encore:Wuthering Waves",
     "db:Chun-Li:Street Fighter",
     "db:Sanhua:Wuthering Waves",
-    "db:Satella:Re:Zero",
-    "db:Taihou:Azur Lane"
+    "db:Satella:Re:Zero"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-11T08:44:58.000Z",
+  "updatedAt": "2026-12-12T04:49:04.211Z",
   "cached": {
     "character": {
-      "name": "Irelia",
-      "source": "League of Legends",
-      "universe": "GAME",
+      "name": "Konan",
+      "source": "Naruto",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Irelia:League of Legends",
-      "nextIndex": 242
+      "globalId": "db:Konan:Naruto",
+      "nextIndex": 177
     },
     "meta": {
-      "source": "League of Legends",
-      "fanbase": 216539,
-      "vibe": "PLAYFUL",
-      "rating": "POPULAR",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Hunter",
-      "description": "Iria hails from the Batabitajira region of the planet Myce and is employed by G…",
-      "image": "https://media.kitsu.app/characters/images/7273/original.jpg"
+      "source": "Naruto",
+      "fanbase": 531167,
+      "vibe": "LOYAL",
+      "rating": "LEGENDARY",
+      "age": "35",
+      "blood": "O",
+      "bio": "Character",
+      "description": "Konan is the partner of the Akatsuki leader, , and the only female ninja in Aka…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/3179-YVD5zJSYrnPg.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1580867980051353672/waifu-8a5305acf7c1527a2e87d835.png?ex=6b1d0989&is=6b1bb809&hm=708116f003a01daf8fb7a1d064673e23819a5bd3b9e920c67faec96b9a1455b3&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581171002719608832/waifu-738df9083fa04a36b986fbee.png?ex=6b1e23bf&is=6b1cd23f&hm=9e23de32b6c255031a52d99c44941e665320a0828881098bec0b30741db42bab&"
   }
 }
