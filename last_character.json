@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Crusch Karsten:Re:Zero",
-  "lastName": "Crusch Karsten",
-  "index": 85,
+  "lastId": "db:Yoruichi Shihouin:Bleach",
+  "lastName": "Yoruichi Shihouin",
+  "index": 181,
   "recent": [
+    "db:Yoruichi Shihouin:Bleach",
     "db:Crusch Karsten:Re:Zero",
     "db:Konan:Naruto",
     "db:Irelia:League of Legends",
@@ -36,15 +37,14 @@
     "db:Neliel Tu Odelschwanck:Bleach",
     "db:Rukia Kuchiki:Bleach",
     "db:Encore:Wuthering Waves",
-    "db:Chun-Li:Street Fighter",
-    "db:Sanhua:Wuthering Waves"
+    "db:Chun-Li:Street Fighter"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-12T21:17:51.285Z",
+  "updatedAt": "2026-12-13T10:53:12.152Z",
   "cached": {
     "character": {
-      "name": "Crusch Karsten",
-      "source": "Re:Zero",
+      "name": "Yoruichi Shihouin",
+      "source": "Bleach",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Crusch Karsten:Re:Zero",
-      "nextIndex": 85
+      "globalId": "db:Yoruichi Shihouin:Bleach",
+      "nextIndex": 181
     },
     "meta": {
-      "source": "Re:Zero",
-      "fanbase": 250412,
-      "vibe": "INTENSE",
-      "rating": "ICONIC",
-      "age": "20",
+      "source": "Bleach",
+      "fanbase": 512525,
+      "vibe": "SEDUCTIVE",
+      "rating": "LEGENDARY",
+      "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Soldier",
-      "description": "Crusch Karsten is the Matriarch of House Karsten and a candidate to become the …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90185-FR9JHyNe5038.jpg"
+      "bio": "Captain",
+      "description": "Previous Position: 22nd Head of Shihōin Clan, Captain of the 2nd Division, Onmi…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581419838050664569/waifu-cabbe95ce713429f4c7d1406.png?ex=6b1f0b7e&is=6b1db9fe&hm=f4c98770f299814ba43f1597117baac707edb694fa5258eb23dd7d7abe2afc31&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581625027898507325/waifu-d0b70b658541131d94d79c7d.png?ex=6b1fca97&is=6b1e7917&hm=d252a8b1f356abd116e7a4dafe80d1eb9802c1397cbcd13df55a7b2f8d9577c0&"
   }
 }
