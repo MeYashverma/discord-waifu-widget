@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Raiden Shogun:Genshin Impact",
-  "lastName": "Raiden Shogun",
-  "index": 1,
+  "lastId": "db:Kotori Itsuka:Date A Live",
+  "lastName": "Kotori Itsuka",
+  "index": 100,
   "recent": [
+    "db:Kotori Itsuka:Date A Live",
     "db:Raiden Shogun:Genshin Impact",
     "db:Yoruichi Shihouin:Bleach",
     "db:Crusch Karsten:Re:Zero",
@@ -36,36 +37,35 @@
     "db:Jeanne:Bayonetta",
     "db:Nina Williams:Tekken",
     "db:Neliel Tu Odelschwanck:Bleach",
-    "db:Rukia Kuchiki:Bleach",
-    "db:Encore:Wuthering Waves"
+    "db:Rukia Kuchiki:Bleach"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-14T02:57:16.838Z",
+  "updatedAt": "2026-12-14T23:56:31.291Z",
   "cached": {
     "character": {
-      "name": "Raiden Shogun",
-      "source": "Genshin Impact",
-      "universe": "GACHA",
+      "name": "Kotori Itsuka",
+      "source": "Date A Live",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Raiden Shogun:Genshin Impact",
-      "nextIndex": 1
+      "globalId": "db:Kotori Itsuka:Date A Live",
+      "nextIndex": 100
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 512118,
-      "vibe": "DOMINANT",
-      "rating": "LEGENDARY",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Archon",
-      "description": "Electro Archon of Inazuma",
-      "image": "https://media.kitsu.app/characters/images/65020/original.jpg"
+      "source": "Date A Live",
+      "fanbase": 211653,
+      "vibe": "SEDUCTIVE",
+      "rating": "POPULAR",
+      "age": "14",
+      "blood": "AB",
+      "bio": "Captain",
+      "description": "cm Kotori is foster sister",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65263-SsnYAtOtAiDK.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581867645047668789/waifu-9cb4afa59a848b420bec987d.png?ex=6b20ac8c&is=6b1f5b0c&hm=70873d181915bc9d74b20a52e932145fb58d1b834ab17efee78544759586bad4&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582184544117989376/waifu-840d16b935057cfa161b0ade.png?ex=6b21d3ae&is=6b20822e&hm=0c4a6f0bdccf02b11ea0d73aa172089adf218683200e7a1baa8fe225b929f1ff&"
   }
 }
