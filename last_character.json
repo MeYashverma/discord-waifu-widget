@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Yoruichi Shihouin:Bleach",
-  "lastName": "Yoruichi Shihouin",
-  "index": 181,
+  "lastId": "db:Raiden Shogun:Genshin Impact",
+  "lastName": "Raiden Shogun",
+  "index": 1,
   "recent": [
+    "db:Raiden Shogun:Genshin Impact",
     "db:Yoruichi Shihouin:Bleach",
     "db:Crusch Karsten:Re:Zero",
     "db:Konan:Naruto",
@@ -36,36 +37,35 @@
     "db:Nina Williams:Tekken",
     "db:Neliel Tu Odelschwanck:Bleach",
     "db:Rukia Kuchiki:Bleach",
-    "db:Encore:Wuthering Waves",
-    "db:Chun-Li:Street Fighter"
+    "db:Encore:Wuthering Waves"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-13T10:53:12.152Z",
+  "updatedAt": "2026-12-14T02:57:16.838Z",
   "cached": {
     "character": {
-      "name": "Yoruichi Shihouin",
-      "source": "Bleach",
-      "universe": "ANIME",
+      "name": "Raiden Shogun",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Yoruichi Shihouin:Bleach",
-      "nextIndex": 181
+      "globalId": "db:Raiden Shogun:Genshin Impact",
+      "nextIndex": 1
     },
     "meta": {
-      "source": "Bleach",
-      "fanbase": 512525,
-      "vibe": "SEDUCTIVE",
+      "source": "Genshin Impact",
+      "fanbase": 512118,
+      "vibe": "DOMINANT",
       "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Captain",
-      "description": "Previous Position: 22nd Head of Shihōin Clan, Captain of the 2nd Division, Onmi…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png"
+      "bio": "Archon",
+      "description": "Electro Archon of Inazuma",
+      "image": "https://media.kitsu.app/characters/images/65020/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581625027898507325/waifu-d0b70b658541131d94d79c7d.png?ex=6b1fca97&is=6b1e7917&hm=d252a8b1f356abd116e7a4dafe80d1eb9802c1397cbcd13df55a7b2f8d9577c0&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1581867645047668789/waifu-9cb4afa59a848b420bec987d.png?ex=6b20ac8c&is=6b1f5b0c&hm=70873d181915bc9d74b20a52e932145fb58d1b834ab17efee78544759586bad4&"
   }
 }
