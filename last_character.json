@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Kotori Itsuka:Date A Live",
-  "lastName": "Kotori Itsuka",
-  "index": 100,
+  "lastId": "db:Ellen Joe:Zenless Zone Zero",
+  "lastName": "Ellen Joe",
+  "index": 35,
   "recent": [
+    "db:Ellen Joe:Zenless Zone Zero",
     "db:Kotori Itsuka:Date A Live",
     "db:Raiden Shogun:Genshin Impact",
     "db:Yoruichi Shihouin:Bleach",
@@ -36,36 +37,35 @@
     "db:Jill Valentine:Resident Evil",
     "db:Jeanne:Bayonetta",
     "db:Nina Williams:Tekken",
-    "db:Neliel Tu Odelschwanck:Bleach",
-    "db:Rukia Kuchiki:Bleach"
+    "db:Neliel Tu Odelschwanck:Bleach"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-14T23:56:31.291Z",
+  "updatedAt": "2026-12-15T17:58:38.637Z",
   "cached": {
     "character": {
-      "name": "Kotori Itsuka",
-      "source": "Date A Live",
-      "universe": "ANIME",
+      "name": "Ellen Joe",
+      "source": "Zenless Zone Zero",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Kotori Itsuka:Date A Live",
-      "nextIndex": 100
+      "globalId": "db:Ellen Joe:Zenless Zone Zero",
+      "nextIndex": 35
     },
     "meta": {
-      "source": "Date A Live",
-      "fanbase": 211653,
-      "vibe": "SEDUCTIVE",
-      "rating": "POPULAR",
-      "age": "14",
-      "blood": "AB",
-      "bio": "Captain",
-      "description": "cm Kotori is foster sister",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65263-SsnYAtOtAiDK.png"
+      "source": "Zenless Zone Zero",
+      "fanbase": 242831,
+      "vibe": "ROYAL",
+      "rating": "ICONIC",
+      "age": "Unknown",
+      "blood": "Unknown",
+      "bio": "Character",
+      "description": "Born November 8, 2142 Planet Aramis, The Canis Major Zone - Joe is the headstro…",
+      "image": "https://media.kitsu.app/characters/images/22030/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582184544117989376/waifu-840d16b935057cfa161b0ade.png?ex=6b21d3ae&is=6b20822e&hm=0c4a6f0bdccf02b11ea0d73aa172089adf218683200e7a1baa8fe225b929f1ff&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582456868398170132/waifu-fcaaf5c99f8625e858b70fcb.png?ex=6b22d14e&is=6b217fce&hm=26efea37b4836689c208a2eb8e41e9f9e24d6d842d7f3b9eb4bf2ab532ae2d8c&"
   }
 }
