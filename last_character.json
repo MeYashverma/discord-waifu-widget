@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ellen Joe:Zenless Zone Zero",
-  "lastName": "Ellen Joe",
-  "index": 35,
+  "lastId": "db:Kokoro:Darling in the Franxx",
+  "lastName": "Kokoro",
+  "index": 145,
   "recent": [
+    "db:Kokoro:Darling in the Franxx",
     "db:Ellen Joe:Zenless Zone Zero",
     "db:Kotori Itsuka:Date A Live",
     "db:Raiden Shogun:Genshin Impact",
@@ -36,36 +37,35 @@
     "db:Kanae Kocho:Demon Slayer",
     "db:Jill Valentine:Resident Evil",
     "db:Jeanne:Bayonetta",
-    "db:Nina Williams:Tekken",
-    "db:Neliel Tu Odelschwanck:Bleach"
+    "db:Nina Williams:Tekken"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-15T17:58:38.637Z",
+  "updatedAt": "2026-12-16T08:23:11.933Z",
   "cached": {
     "character": {
-      "name": "Ellen Joe",
-      "source": "Zenless Zone Zero",
-      "universe": "GACHA",
+      "name": "Kokoro",
+      "source": "Darling in the Franxx",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ellen Joe:Zenless Zone Zero",
-      "nextIndex": 35
+      "globalId": "db:Kokoro:Darling in the Franxx",
+      "nextIndex": 145
     },
     "meta": {
-      "source": "Zenless Zone Zero",
-      "fanbase": 242831,
-      "vibe": "ROYAL",
-      "rating": "ICONIC",
-      "age": "Unknown",
-      "blood": "Unknown",
+      "source": "Darling in the Franxx",
+      "fanbase": 186044,
+      "vibe": "WHOLESOME",
+      "rating": "POPULAR",
+      "age": "14-15",
+      "blood": "O Rh+",
       "bio": "Character",
-      "description": "Born November 8, 2142 Planet Aramis, The Canis Major Zone - Joe is the headstro…",
-      "image": "https://media.kitsu.app/characters/images/22030/original.jpg"
+      "description": "cm Pilots the Franxx Genista with",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124386-vc248g43ap3m.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582456868398170132/waifu-fcaaf5c99f8625e858b70fcb.png?ex=6b22d14e&is=6b217fce&hm=26efea37b4836689c208a2eb8e41e9f9e24d6d842d7f3b9eb4bf2ab532ae2d8c&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582674441282912396/waifu-a3f3b136e26a6fcbc5b05395.png?ex=6b239bef&is=6b224a6f&hm=b993b7d9e226064758c9cb7e5988fc42ee8ed696d094e7b0261f6dc99cb5e41e&"
   }
 }
