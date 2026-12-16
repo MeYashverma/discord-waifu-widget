@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Kokoro:Darling in the Franxx",
-  "lastName": "Kokoro",
-  "index": 145,
+  "lastId": "db:Lulu:Final Fantasy X",
+  "lastName": "Lulu",
+  "index": 216,
   "recent": [
+    "db:Lulu:Final Fantasy X",
     "db:Kokoro:Darling in the Franxx",
     "db:Ellen Joe:Zenless Zone Zero",
     "db:Kotori Itsuka:Date A Live",
@@ -36,36 +37,35 @@
     "db:Black Swan:Honkai Star Rail",
     "db:Kanae Kocho:Demon Slayer",
     "db:Jill Valentine:Resident Evil",
-    "db:Jeanne:Bayonetta",
-    "db:Nina Williams:Tekken"
+    "db:Jeanne:Bayonetta"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-16T08:23:11.933Z",
+  "updatedAt": "2026-12-16T20:36:40.937Z",
   "cached": {
     "character": {
-      "name": "Kokoro",
-      "source": "Darling in the Franxx",
-      "universe": "ANIME",
+      "name": "Lulu",
+      "source": "Final Fantasy X",
+      "universe": "JRPG",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Kokoro:Darling in the Franxx",
-      "nextIndex": 145
+      "globalId": "db:Lulu:Final Fantasy X",
+      "nextIndex": 216
     },
     "meta": {
-      "source": "Darling in the Franxx",
-      "fanbase": 186044,
-      "vibe": "WHOLESOME",
-      "rating": "POPULAR",
-      "age": "14-15",
-      "blood": "O Rh+",
-      "bio": "Character",
-      "description": "cm Pilots the Franxx Genista with",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124386-vc248g43ap3m.jpg"
+      "source": "Final Fantasy X",
+      "fanbase": 237885,
+      "vibe": "PLAYFUL",
+      "rating": "ICONIC",
+      "age": "17-18",
+      "blood": "Unknown",
+      "bio": "Maid",
+      "description": "Nationality: Britannian Relatives: Nunnally Lamperouge Allegiance: Order of the…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582674441282912396/waifu-a3f3b136e26a6fcbc5b05395.png?ex=6b239bef&is=6b224a6f&hm=b993b7d9e226064758c9cb7e5988fc42ee8ed696d094e7b0261f6dc99cb5e41e&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582859028143411211/waifu-444faff8b4f1f68111d7eb6e.png?ex=6b2447d8&is=6b22f658&hm=0418d8a98b192cca77d18b10675bd642b9672fd48f29be984bd24ba1d94e0ec2&"
   }
 }
