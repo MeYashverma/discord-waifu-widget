@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Reina Mishima:Tekken 8",
-  "lastName": "Reina Mishima",
-  "index": 252,
+  "lastId": "db:Ada Wong:Resident Evil",
+  "lastName": "Ada Wong",
+  "index": 229,
   "recent": [
+    "db:Ada Wong:Resident Evil",
     "db:Reina Mishima:Tekken 8",
     "db:Lulu:Final Fantasy X",
     "db:Kokoro:Darling in the Franxx",
@@ -36,15 +37,14 @@
     "db:C.C.:Code Geass",
     "db:Cammy White:Street Fighter",
     "db:Black Swan:Honkai Star Rail",
-    "db:Kanae Kocho:Demon Slayer",
-    "db:Jill Valentine:Resident Evil"
+    "db:Kanae Kocho:Demon Slayer"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-17T03:57:22.413Z",
+  "updatedAt": "2026-12-17T12:06:15.357Z",
   "cached": {
     "character": {
-      "name": "Reina Mishima",
-      "source": "Tekken 8",
+      "name": "Ada Wong",
+      "source": "Resident Evil",
       "universe": "GAME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Reina Mishima:Tekken 8",
-      "nextIndex": 252
+      "globalId": "db:Ada Wong:Resident Evil",
+      "nextIndex": 229
     },
     "meta": {
-      "source": "Tekken 8",
-      "fanbase": 258864,
+      "source": "Resident Evil",
+      "fanbase": 240692,
       "vibe": "CONFIDENT",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Reika Mishima first appears in the series as the subject of one of Ayato's pain…",
-      "image": "https://media.kitsu.app/characters/images/3318/original.jpg"
+      "description": "Ada Wong is a red-clad, cunning and formidable secret agent of Chinese heritage…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/35551.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1582969932453388478/waifu-7795b2f17c0a595ccd6a3dfb.png?ex=6b24af22&is=6b235da2&hm=b02177beb44b2bdbe4f10c38702e00b5679e82618772486e17422897e4fee59c&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583092963544662056/waifu-97c21e28ec268c5693296c9c.png?ex=6b2521b6&is=6b23d036&hm=97cbd548b5dbbdb5240394eac38c2b9163a8be9d29184fcea4bc0a74485dd15c&"
   }
 }
