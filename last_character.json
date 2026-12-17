@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ada Wong:Resident Evil",
-  "lastName": "Ada Wong",
-  "index": 229,
+  "lastId": "db:Koneko Toujou:High School DxD",
+  "lastName": "Koneko Toujou",
+  "index": 92,
   "recent": [
+    "db:Koneko Toujou:High School DxD",
     "db:Ada Wong:Resident Evil",
     "db:Reina Mishima:Tekken 8",
     "db:Lulu:Final Fantasy X",
@@ -36,36 +37,35 @@
     "db:Akeno Himejima:High School DxD",
     "db:C.C.:Code Geass",
     "db:Cammy White:Street Fighter",
-    "db:Black Swan:Honkai Star Rail",
-    "db:Kanae Kocho:Demon Slayer"
+    "db:Black Swan:Honkai Star Rail"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-17T12:06:15.357Z",
+  "updatedAt": "2026-12-17T21:38:07.196Z",
   "cached": {
     "character": {
-      "name": "Ada Wong",
-      "source": "Resident Evil",
-      "universe": "GAME",
+      "name": "Koneko Toujou",
+      "source": "High School DxD",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ada Wong:Resident Evil",
-      "nextIndex": 229
+      "globalId": "db:Koneko Toujou:High School DxD",
+      "nextIndex": 92
     },
     "meta": {
-      "source": "Resident Evil",
-      "fanbase": 240692,
-      "vibe": "CONFIDENT",
+      "source": "High School DxD",
+      "fanbase": 257408,
+      "vibe": "WHOLESOME",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "Ada Wong is a red-clad, cunning and formidable secret agent of Chinese heritage…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/35551.jpg"
+      "bio": "Student",
+      "description": "Rank: Low-class devil /Rook Power: Youjutsu A 10th grade student",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51343-pt1UDTRvAXfY.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583092963544662056/waifu-97c21e28ec268c5693296c9c.png?ex=6b2521b6&is=6b23d036&hm=97cbd548b5dbbdb5240394eac38c2b9163a8be9d29184fcea4bc0a74485dd15c&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583236876020752424/waifu-80fb9df5b4170399098a75fd.png?ex=6b25a7be&is=6b24563e&hm=b3fd6c7e74e6a3a11426aeb9ea4f63757834443fb53711fbe6d0e9356512a928&"
   }
 }
