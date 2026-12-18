@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Koneko Toujou:High School DxD",
-  "lastName": "Koneko Toujou",
-  "index": 92,
+  "lastId": "db:Scarlet:Nikke",
+  "lastName": "Scarlet",
+  "index": 54,
   "recent": [
+    "db:Scarlet:Nikke",
     "db:Koneko Toujou:High School DxD",
     "db:Ada Wong:Resident Evil",
     "db:Reina Mishima:Tekken 8",
@@ -36,36 +37,35 @@
     "db:Shenhe:Genshin Impact",
     "db:Akeno Himejima:High School DxD",
     "db:C.C.:Code Geass",
-    "db:Cammy White:Street Fighter",
-    "db:Black Swan:Honkai Star Rail"
+    "db:Cammy White:Street Fighter"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-17T21:38:07.196Z",
+  "updatedAt": "2026-12-18T03:17:24.857Z",
   "cached": {
     "character": {
-      "name": "Koneko Toujou",
-      "source": "High School DxD",
-      "universe": "ANIME",
+      "name": "Scarlet",
+      "source": "Nikke",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Koneko Toujou:High School DxD",
-      "nextIndex": 92
+      "globalId": "db:Scarlet:Nikke",
+      "nextIndex": 54
     },
     "meta": {
-      "source": "High School DxD",
-      "fanbase": 257408,
-      "vibe": "WHOLESOME",
-      "rating": "ICONIC",
-      "age": "Unknown",
+      "source": "Nikke",
+      "fanbase": 197117,
+      "vibe": "TSUNDERE",
+      "rating": "POPULAR",
+      "age": "19-21",
       "blood": "Unknown",
-      "bio": "Student",
-      "description": "Rank: Low-class devil /Rook Power: Youjutsu A 10th grade student",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51343-pt1UDTRvAXfY.png"
+      "bio": "Mage",
+      "description": "An S-class mage from the Fairy Tail Guild who uses requip magic, which allows h…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583236876020752424/waifu-80fb9df5b4170399098a75fd.png?ex=6b25a7be&is=6b24563e&hm=b3fd6c7e74e6a3a11426aeb9ea4f63757834443fb53711fbe6d0e9356512a928&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583322264122695903/waifu-5b452ccac618736f35291e65.png?ex=6b25f744&is=6b24a5c4&hm=5e8af20567c286101230a37b42b22afbe15195f34c71ecb018440f1662c10ca9&"
   }
 }
