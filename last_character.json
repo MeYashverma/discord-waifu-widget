@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Misa Amane:Death Note",
-  "lastName": "Misa Amane",
-  "index": 295,
+  "lastId": "db:Princess Zelda:The Legend of Zelda",
+  "lastName": "Princess Zelda",
+  "index": 265,
   "recent": [
+    "db:Princess Zelda:The Legend of Zelda",
     "db:Misa Amane:Death Note",
     "db:Scarlet:Nikke",
     "db:Koneko Toujou:High School DxD",
@@ -36,36 +37,35 @@
     "db:Ikuno:Darling in the Franxx",
     "db:Grace Howard:Zenless Zone Zero",
     "db:Shenhe:Genshin Impact",
-    "db:Akeno Himejima:High School DxD",
-    "db:C.C.:Code Geass"
+    "db:Akeno Himejima:High School DxD"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-18T11:47:28.924Z",
+  "updatedAt": "2026-12-18T17:08:08.026Z",
   "cached": {
     "character": {
-      "name": "Misa Amane",
-      "source": "Death Note",
-      "universe": "ANIME",
+      "name": "Princess Zelda",
+      "source": "The Legend of Zelda",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Misa Amane:Death Note",
-      "nextIndex": 295
+      "globalId": "db:Princess Zelda:The Legend of Zelda",
+      "nextIndex": 265
     },
     "meta": {
-      "source": "Death Note",
-      "fanbase": 225453,
-      "vibe": "TSUNDERE",
+      "source": "The Legend of Zelda",
+      "fanbase": 241705,
+      "vibe": "ROYAL",
       "rating": "ICONIC",
       "age": "Unknown",
-      "blood": "AB",
-      "bio": "Idol",
-      "description": "Misa is a famous model, singer and actress and has an immense crush on",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
+      "blood": "Unknown",
+      "bio": "Captain",
+      "description": "Zelda/Zeruda is Claymore No",
+      "image": "https://media.kitsu.app/characters/images/43274/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583450626778726544/waifu-5f7bc451f018b2f82cb25fda.png?ex=6b266ed0&is=6b251d50&hm=478d807bfc6dede9ea111dc47955a9fb21d6c842e1648e627d8c049bc93c4a40&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583531321119080548/waifu-4573567935cb9a45d41ff6ab.png?ex=6b26b9f7&is=6b256877&hm=3af96e260ed9b8ce996671be339dafafc9b02a2b879052c45e0004caaf9fe0e3&"
   }
 }
