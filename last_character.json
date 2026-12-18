@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Scarlet:Nikke",
-  "lastName": "Scarlet",
-  "index": 54,
+  "lastId": "db:Misa Amane:Death Note",
+  "lastName": "Misa Amane",
+  "index": 295,
   "recent": [
+    "db:Misa Amane:Death Note",
     "db:Scarlet:Nikke",
     "db:Koneko Toujou:High School DxD",
     "db:Ada Wong:Resident Evil",
@@ -36,36 +37,35 @@
     "db:Grace Howard:Zenless Zone Zero",
     "db:Shenhe:Genshin Impact",
     "db:Akeno Himejima:High School DxD",
-    "db:C.C.:Code Geass",
-    "db:Cammy White:Street Fighter"
+    "db:C.C.:Code Geass"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-18T03:17:24.857Z",
+  "updatedAt": "2026-12-18T11:47:28.924Z",
   "cached": {
     "character": {
-      "name": "Scarlet",
-      "source": "Nikke",
-      "universe": "GACHA",
+      "name": "Misa Amane",
+      "source": "Death Note",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Scarlet:Nikke",
-      "nextIndex": 54
+      "globalId": "db:Misa Amane:Death Note",
+      "nextIndex": 295
     },
     "meta": {
-      "source": "Nikke",
-      "fanbase": 197117,
+      "source": "Death Note",
+      "fanbase": 225453,
       "vibe": "TSUNDERE",
-      "rating": "POPULAR",
-      "age": "19-21",
-      "blood": "Unknown",
-      "bio": "Mage",
-      "description": "An S-class mage from the Fairy Tail Guild who uses requip magic, which allows h…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg"
+      "rating": "ICONIC",
+      "age": "Unknown",
+      "blood": "AB",
+      "bio": "Idol",
+      "description": "Misa is a famous model, singer and actress and has an immense crush on",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583322264122695903/waifu-5b452ccac618736f35291e65.png?ex=6b25f744&is=6b24a5c4&hm=5e8af20567c286101230a37b42b22afbe15195f34c71ecb018440f1662c10ca9&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583450626778726544/waifu-5f7bc451f018b2f82cb25fda.png?ex=6b266ed0&is=6b251d50&hm=478d807bfc6dede9ea111dc47955a9fb21d6c842e1648e627d8c049bc93c4a40&"
   }
 }
