@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Rin Tohsaka:Fate/stay night",
-  "lastName": "Rin Tohsaka",
-  "index": 203,
+  "lastId": "db:Marian:Nikke",
+  "lastName": "Marian",
+  "index": 53,
   "recent": [
+    "db:Marian:Nikke",
     "db:Rin Tohsaka:Fate/stay night",
     "db:Bulma:Dragon Ball",
     "db:Chun-Li:Street Fighter",
@@ -36,36 +37,35 @@
     "db:Rosanna:Nikke",
     "db:Irene Belserion:Fairy Tail",
     "db:Ashley Graham:Resident Evil 4",
-    "db:Selena:Punishing Gray Raven",
-    "db:Ikuno:Darling in the Franxx"
+    "db:Selena:Punishing Gray Raven"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-19T11:14:48.585Z",
+  "updatedAt": "2026-12-19T16:16:54.054Z",
   "cached": {
     "character": {
-      "name": "Rin Tohsaka",
-      "source": "Fate/stay night",
-      "universe": "ANIME",
+      "name": "Marian",
+      "source": "Nikke",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Rin Tohsaka:Fate/stay night",
-      "nextIndex": 203
+      "globalId": "db:Marian:Nikke",
+      "nextIndex": 53
     },
     "meta": {
-      "source": "Fate/stay night",
-      "fanbase": 218647,
-      "vibe": "DEADLY",
-      "rating": "POPULAR",
-      "age": "17-19",
-      "blood": "O",
-      "bio": "Mage",
-      "description": "cm , Rin is a model student and idol of 's school",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b498-lwawtSpLyATL.png"
+      "source": "Nikke",
+      "fanbase": 243325,
+      "vibe": "TSUNDERE",
+      "rating": "ICONIC",
+      "age": "Unknown",
+      "blood": "AB",
+      "bio": "Character",
+      "description": "cm Affiliation: Black Order 's teacher, a scientist, and also one of the five E…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2283-OAmnSWkiGJcG.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583804792868700260/waifu-821e17dde8ac09a95e5718c9.png?ex=6b27b8a8&is=6b266728&hm=93666bc71890b973b180bb53febb70bf47bf858bea32d4d6c369773e45a83a78&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583880812573753506/waifu-42ef2b7f23eafce8f07e7d30.png?ex=6b27ff74&is=6b26adf4&hm=fd5cc8b4e9ebab2babb9e7e92523cc17ab3f8037c35d3e1598d799ef88cb6d83&"
   }
 }
