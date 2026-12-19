@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Chun-Li:Street Fighter",
-  "lastName": "Chun-Li",
-  "index": 243,
+  "lastId": "db:Bulma:Dragon Ball",
+  "lastName": "Bulma",
+  "index": 299,
   "recent": [
+    "db:Bulma:Dragon Ball",
     "db:Chun-Li:Street Fighter",
     "db:Princess Zelda:The Legend of Zelda",
     "db:Misa Amane:Death Note",
@@ -36,36 +37,35 @@
     "db:Ashley Graham:Resident Evil 4",
     "db:Selena:Punishing Gray Raven",
     "db:Ikuno:Darling in the Franxx",
-    "db:Grace Howard:Zenless Zone Zero",
-    "db:Shenhe:Genshin Impact"
+    "db:Grace Howard:Zenless Zone Zero"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-18T21:26:39.331Z",
+  "updatedAt": "2026-12-19T03:11:13.003Z",
   "cached": {
     "character": {
-      "name": "Chun-Li",
-      "source": "Street Fighter",
-      "universe": "GAME",
+      "name": "Bulma",
+      "source": "Dragon Ball",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Chun-Li:Street Fighter",
-      "nextIndex": 243
+      "globalId": "db:Bulma:Dragon Ball",
+      "nextIndex": 299
     },
     "meta": {
-      "source": "Street Fighter",
-      "fanbase": 227393,
-      "vibe": "CHAOTIC",
+      "source": "Dragon Ball",
+      "fanbase": 240916,
+      "vibe": "MYSTERIOUS",
       "rating": "ICONIC",
       "age": "Unknown",
-      "blood": "A",
+      "blood": "Unknown",
       "bio": "Character",
-      "description": "Chun-Li is a video game character created by Capcom",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5165-g0Vo7XosHh4I.png"
+      "description": "Birth Year: 733 Age Race: Earthling Bulma is originally a secondary main charac…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583596380255952907/waifu-9ce2d8bd420a4b06168479ea.png?ex=6b26f68e&is=6b25a50e&hm=284b6ee1316e2129418d385555a564162fa15abdbf5f363cc09856a1df401521&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583683092592197764/waifu-39e9d754bba761d35f9f281b.png?ex=6b274750&is=6b25f5d0&hm=8c378a75357b66a670b5c63b6d1faf0948efb7da11d98baff22472810adc7d2b&"
   }
 }
