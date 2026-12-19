@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Bulma:Dragon Ball",
-  "lastName": "Bulma",
-  "index": 299,
+  "lastId": "db:Rin Tohsaka:Fate/stay night",
+  "lastName": "Rin Tohsaka",
+  "index": 203,
   "recent": [
+    "db:Rin Tohsaka:Fate/stay night",
     "db:Bulma:Dragon Ball",
     "db:Chun-Li:Street Fighter",
     "db:Princess Zelda:The Legend of Zelda",
@@ -36,15 +37,14 @@
     "db:Irene Belserion:Fairy Tail",
     "db:Ashley Graham:Resident Evil 4",
     "db:Selena:Punishing Gray Raven",
-    "db:Ikuno:Darling in the Franxx",
-    "db:Grace Howard:Zenless Zone Zero"
+    "db:Ikuno:Darling in the Franxx"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-19T03:11:13.003Z",
+  "updatedAt": "2026-12-19T11:14:48.585Z",
   "cached": {
     "character": {
-      "name": "Bulma",
-      "source": "Dragon Ball",
+      "name": "Rin Tohsaka",
+      "source": "Fate/stay night",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Bulma:Dragon Ball",
-      "nextIndex": 299
+      "globalId": "db:Rin Tohsaka:Fate/stay night",
+      "nextIndex": 203
     },
     "meta": {
-      "source": "Dragon Ball",
-      "fanbase": 240916,
-      "vibe": "MYSTERIOUS",
-      "rating": "ICONIC",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Character",
-      "description": "Birth Year: 733 Age Race: Earthling Bulma is originally a secondary main charac…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg"
+      "source": "Fate/stay night",
+      "fanbase": 218647,
+      "vibe": "DEADLY",
+      "rating": "POPULAR",
+      "age": "17-19",
+      "blood": "O",
+      "bio": "Mage",
+      "description": "cm , Rin is a model student and idol of 's school",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b498-lwawtSpLyATL.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583683092592197764/waifu-39e9d754bba761d35f9f281b.png?ex=6b274750&is=6b25f5d0&hm=8c378a75357b66a670b5c63b6d1faf0948efb7da11d98baff22472810adc7d2b&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583804792868700260/waifu-821e17dde8ac09a95e5718c9.png?ex=6b27b8a8&is=6b266728&hm=93666bc71890b973b180bb53febb70bf47bf858bea32d4d6c369773e45a83a78&"
   }
 }
