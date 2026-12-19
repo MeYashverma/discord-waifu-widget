@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Marian:Nikke",
-  "lastName": "Marian",
-  "index": 53,
+  "lastId": "db:Narberal Gamma:Overlord",
+  "lastName": "Narberal Gamma",
+  "index": 199,
   "recent": [
+    "db:Narberal Gamma:Overlord",
     "db:Marian:Nikke",
     "db:Rin Tohsaka:Fate/stay night",
     "db:Bulma:Dragon Ball",
@@ -36,36 +37,35 @@
     "db:Dorio:Cyberpunk Edgerunners",
     "db:Rosanna:Nikke",
     "db:Irene Belserion:Fairy Tail",
-    "db:Ashley Graham:Resident Evil 4",
-    "db:Selena:Punishing Gray Raven"
+    "db:Ashley Graham:Resident Evil 4"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-19T16:16:54.054Z",
+  "updatedAt": "2026-12-19T20:43:54.498Z",
   "cached": {
     "character": {
-      "name": "Marian",
-      "source": "Nikke",
-      "universe": "GACHA",
+      "name": "Narberal Gamma",
+      "source": "Overlord",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Marian:Nikke",
-      "nextIndex": 53
+      "globalId": "db:Narberal Gamma:Overlord",
+      "nextIndex": 199
     },
     "meta": {
-      "source": "Nikke",
-      "fanbase": 243325,
-      "vibe": "TSUNDERE",
-      "rating": "ICONIC",
+      "source": "Overlord",
+      "fanbase": 183038,
+      "vibe": "WHOLESOME",
+      "rating": "POPULAR",
       "age": "Unknown",
-      "blood": "AB",
-      "bio": "Character",
-      "description": "cm Affiliation: Black Order 's teacher, a scientist, and also one of the five E…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2283-OAmnSWkiGJcG.jpg"
+      "blood": "Unknown",
+      "bio": "Maid",
+      "description": "One of the Pleiades, combat maids of the Tenth floor under",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89152-S3WrhOMakSCq.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583880812573753506/waifu-42ef2b7f23eafce8f07e7d30.png?ex=6b27ff74&is=6b26adf4&hm=fd5cc8b4e9ebab2babb9e7e92523cc17ab3f8037c35d3e1598d799ef88cb6d83&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583948010075717722/waifu-5797255dee23bc8b573da77f.png?ex=6b283e09&is=6b26ec89&hm=0cfe6d39ff7d3470f5895b48c088eca6aecc3cf0d18727642712ab1e900e4f89&"
   }
 }
