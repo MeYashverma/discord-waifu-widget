@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jewelry Bonney:One Piece",
-  "lastName": "Jewelry Bonney",
-  "index": 169,
+  "lastId": "db:Soi Fon:Bleach",
+  "lastName": "Soi Fon",
+  "index": 185,
   "recent": [
+    "db:Soi Fon:Bleach",
     "db:Jewelry Bonney:One Piece",
     "db:Narberal Gamma:Overlord",
     "db:Marian:Nikke",
@@ -36,15 +37,14 @@
     "db:Xianyun:Genshin Impact",
     "db:Cereza:Bayonetta Origins",
     "db:Dorio:Cyberpunk Edgerunners",
-    "db:Rosanna:Nikke",
-    "db:Irene Belserion:Fairy Tail"
+    "db:Rosanna:Nikke"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-20T02:54:21.637Z",
+  "updatedAt": "2026-12-20T11:24:33.934Z",
   "cached": {
     "character": {
-      "name": "Jewelry Bonney",
-      "source": "One Piece",
+      "name": "Soi Fon",
+      "source": "Bleach",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jewelry Bonney:One Piece",
-      "nextIndex": 169
+      "globalId": "db:Soi Fon:Bleach",
+      "nextIndex": 185
     },
     "meta": {
-      "source": "One Piece",
-      "fanbase": 607390,
-      "vibe": "MYSTERIOUS",
+      "source": "Bleach",
+      "fanbase": 533158,
+      "vibe": "CONFIDENT",
       "rating": "LEGENDARY",
-      "age": "22-",
-      "blood": "F",
+      "age": "Unknown",
+      "blood": "Unknown",
       "bio": "Captain",
-      "description": "Affiliations: Bonney Pirates; Supernovas Occupations: Pirate; Captain cm Bounty…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png"
+      "description": "Race: Shinigami cm Rank: Captain of the 2nd Division, Commander-in-Chief of the…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b905-zKwCoIRiYJSr.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584041237810511962/waifu-ee1f320adf7df8967a37e124.png?ex=6b2894dd&is=6b27435d&hm=18c5d0bd4cfdb79806e9790797550c8333e61c4ce7c47e922165609b20312aa1&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584169634322456626/waifu-e25dbd3e728b846f3867955c.png?ex=6b290c71&is=6b27baf1&hm=30892dc990a988df0a416026dfd3a9e70c861d7cc673f60cc54a19221193c9fa&"
   }
 }
