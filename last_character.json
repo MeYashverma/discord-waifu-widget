@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Narberal Gamma:Overlord",
-  "lastName": "Narberal Gamma",
-  "index": 199,
+  "lastId": "db:Jewelry Bonney:One Piece",
+  "lastName": "Jewelry Bonney",
+  "index": 169,
   "recent": [
+    "db:Jewelry Bonney:One Piece",
     "db:Narberal Gamma:Overlord",
     "db:Marian:Nikke",
     "db:Rin Tohsaka:Fate/stay night",
@@ -36,15 +37,14 @@
     "db:Cereza:Bayonetta Origins",
     "db:Dorio:Cyberpunk Edgerunners",
     "db:Rosanna:Nikke",
-    "db:Irene Belserion:Fairy Tail",
-    "db:Ashley Graham:Resident Evil 4"
+    "db:Irene Belserion:Fairy Tail"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-19T20:43:54.498Z",
+  "updatedAt": "2026-12-20T02:54:21.637Z",
   "cached": {
     "character": {
-      "name": "Narberal Gamma",
-      "source": "Overlord",
+      "name": "Jewelry Bonney",
+      "source": "One Piece",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Narberal Gamma:Overlord",
-      "nextIndex": 199
+      "globalId": "db:Jewelry Bonney:One Piece",
+      "nextIndex": 169
     },
     "meta": {
-      "source": "Overlord",
-      "fanbase": 183038,
-      "vibe": "WHOLESOME",
-      "rating": "POPULAR",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Maid",
-      "description": "One of the Pleiades, combat maids of the Tenth floor under",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89152-S3WrhOMakSCq.png"
+      "source": "One Piece",
+      "fanbase": 607390,
+      "vibe": "MYSTERIOUS",
+      "rating": "LEGENDARY",
+      "age": "22-",
+      "blood": "F",
+      "bio": "Captain",
+      "description": "Affiliations: Bonney Pirates; Supernovas Occupations: Pirate; Captain cm Bounty…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1583948010075717722/waifu-5797255dee23bc8b573da77f.png?ex=6b283e09&is=6b26ec89&hm=0cfe6d39ff7d3470f5895b48c088eca6aecc3cf0d18727642712ab1e900e4f89&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584041237810511962/waifu-ee1f320adf7df8967a37e124.png?ex=6b2894dd&is=6b27435d&hm=18c5d0bd4cfdb79806e9790797550c8333e61c4ce7c47e922165609b20312aa1&"
   }
 }
