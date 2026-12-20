@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ravel Phenex:High School DxD",
-  "lastName": "Ravel Phenex",
-  "index": 96,
+  "lastId": "db:Android 18:Dragon Ball Z",
+  "lastName": "Android 18",
+  "index": 298,
   "recent": [
+    "db:Android 18:Dragon Ball Z",
     "db:Ravel Phenex:High School DxD",
     "db:Soi Fon:Bleach",
     "db:Jewelry Bonney:One Piece",
@@ -36,15 +37,14 @@
     "db:Makoto Niijima:Persona 5",
     "db:Akame:Akame ga Kill!",
     "db:Xianyun:Genshin Impact",
-    "db:Cereza:Bayonetta Origins",
-    "db:Dorio:Cyberpunk Edgerunners"
+    "db:Cereza:Bayonetta Origins"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-20T16:32:11.231Z",
+  "updatedAt": "2026-12-20T20:55:53.684Z",
   "cached": {
     "character": {
-      "name": "Ravel Phenex",
-      "source": "High School DxD",
+      "name": "Android 18",
+      "source": "Dragon Ball Z",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ravel Phenex:High School DxD",
-      "nextIndex": 96
+      "globalId": "db:Android 18:Dragon Ball Z",
+      "nextIndex": 298
     },
     "meta": {
-      "source": "High School DxD",
-      "fanbase": 229517,
-      "vibe": "LOYAL",
+      "source": "Dragon Ball Z",
+      "fanbase": 265065,
+      "vibe": "SEDUCTIVE",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "sister",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58341-TKto1nFGrA7r.png"
+      "bio": "Android",
+      "description": "Android 18 is a fictional character who first appears in the Dragon Ball manga …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4318-HfIy9rOIOZXM.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584247049820577924/waifu-5ede3d7fd87edff4b0107ea3.png?ex=6b29548a&is=6b28030a&hm=57f9f230bc954c99aab511ced17f005b6d1d7087007a42d9a8feba4c35520b62&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584313413528453190/waifu-a65371d1478b3150377c3c7c.png?ex=6b299258&is=6b2840d8&hm=c29b433a3563459e36df8f5fe239df5b073ba065cab60c2c6ef2890ca516235d&"
   }
 }
