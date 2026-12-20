@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Soi Fon:Bleach",
-  "lastName": "Soi Fon",
-  "index": 185,
+  "lastId": "db:Ravel Phenex:High School DxD",
+  "lastName": "Ravel Phenex",
+  "index": 96,
   "recent": [
+    "db:Ravel Phenex:High School DxD",
     "db:Soi Fon:Bleach",
     "db:Jewelry Bonney:One Piece",
     "db:Narberal Gamma:Overlord",
@@ -36,15 +37,14 @@
     "db:Akame:Akame ga Kill!",
     "db:Xianyun:Genshin Impact",
     "db:Cereza:Bayonetta Origins",
-    "db:Dorio:Cyberpunk Edgerunners",
-    "db:Rosanna:Nikke"
+    "db:Dorio:Cyberpunk Edgerunners"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-20T11:24:33.934Z",
+  "updatedAt": "2026-12-20T16:32:11.231Z",
   "cached": {
     "character": {
-      "name": "Soi Fon",
-      "source": "Bleach",
+      "name": "Ravel Phenex",
+      "source": "High School DxD",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Soi Fon:Bleach",
-      "nextIndex": 185
+      "globalId": "db:Ravel Phenex:High School DxD",
+      "nextIndex": 96
     },
     "meta": {
-      "source": "Bleach",
-      "fanbase": 533158,
-      "vibe": "CONFIDENT",
-      "rating": "LEGENDARY",
+      "source": "High School DxD",
+      "fanbase": 229517,
+      "vibe": "LOYAL",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Captain",
-      "description": "Race: Shinigami cm Rank: Captain of the 2nd Division, Commander-in-Chief of the…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b905-zKwCoIRiYJSr.png"
+      "bio": "Character",
+      "description": "sister",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58341-TKto1nFGrA7r.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584169634322456626/waifu-e25dbd3e728b846f3867955c.png?ex=6b290c71&is=6b27baf1&hm=30892dc990a988df0a416026dfd3a9e70c861d7cc673f60cc54a19221193c9fa&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584247049820577924/waifu-5ede3d7fd87edff4b0107ea3.png?ex=6b29548a&is=6b28030a&hm=57f9f230bc954c99aab511ced17f005b6d1d7087007a42d9a8feba4c35520b62&"
   }
 }
