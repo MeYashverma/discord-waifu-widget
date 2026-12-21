@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Lucy:Cyberpunk Edgerunners",
-  "lastName": "Lucy",
-  "index": 254,
+  "lastId": "db:Navia:Genshin Impact",
+  "lastName": "Navia",
+  "index": 6,
   "recent": [
+    "db:Navia:Genshin Impact",
     "db:Lucy:Cyberpunk Edgerunners",
     "db:Ikuno:Darling in the Franxx",
     "db:Android 18:Dragon Ball Z",
@@ -36,36 +37,35 @@
     "db:Taoqi:Wuthering Waves",
     "db:Rosa:Bayonetta",
     "db:Jane Doe:Zenless Zone Zero",
-    "db:Makoto Niijima:Persona 5",
-    "db:Akame:Akame ga Kill!"
+    "db:Makoto Niijima:Persona 5"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-21T13:51:11.092Z",
+  "updatedAt": "2026-12-21T23:55:12.282Z",
   "cached": {
     "character": {
-      "name": "Lucy",
-      "source": "Cyberpunk Edgerunners",
-      "universe": "ANIME",
+      "name": "Navia",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Lucy:Cyberpunk Edgerunners",
-      "nextIndex": 254
+      "globalId": "db:Navia:Genshin Impact",
+      "nextIndex": 6
     },
     "meta": {
-      "source": "Cyberpunk Edgerunners",
-      "fanbase": 217233,
-      "vibe": "SEDUCTIVE",
-      "rating": "POPULAR",
+      "source": "Genshin Impact",
+      "fanbase": 532878,
+      "vibe": "INTENSE",
+      "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Netrunner",
-      "description": "Moon-dreaming netrunner",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png"
+      "bio": "Character",
+      "description": "An orphan adopted into the Agnus family to serve as a stand-in for the Duke's s…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b263449-gi3v66ZrYzUx.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584568920868913152/waifu-1462c1e799f9fc87b7a5c8cf.png?ex=6b2a804e&is=6b292ece&hm=c1985ad0272f12d398c9546d3098a14b37ed3165562b2272f08a4af034350007&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584720926992236606/waifu-cb8cb73951238a581e5c4cd0.png?ex=6b2b0ddf&is=6b29bc5f&hm=12b9d3cc3b691a73c0fa8b01611f05358c120e03bbdc8473bb5801b0bed7eb6a&"
   }
 }
