@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ikuno:Darling in the Franxx",
-  "lastName": "Ikuno",
-  "index": 146,
+  "lastId": "db:Lucy:Cyberpunk Edgerunners",
+  "lastName": "Lucy",
+  "index": 254,
   "recent": [
+    "db:Lucy:Cyberpunk Edgerunners",
     "db:Ikuno:Darling in the Franxx",
     "db:Android 18:Dragon Ball Z",
     "db:Ravel Phenex:High School DxD",
@@ -36,15 +37,14 @@
     "db:Rosa:Bayonetta",
     "db:Jane Doe:Zenless Zone Zero",
     "db:Makoto Niijima:Persona 5",
-    "db:Akame:Akame ga Kill!",
-    "db:Xianyun:Genshin Impact"
+    "db:Akame:Akame ga Kill!"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-21T03:13:41.456Z",
+  "updatedAt": "2026-12-21T13:51:11.092Z",
   "cached": {
     "character": {
-      "name": "Ikuno",
-      "source": "Darling in the Franxx",
+      "name": "Lucy",
+      "source": "Cyberpunk Edgerunners",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ikuno:Darling in the Franxx",
-      "nextIndex": 146
+      "globalId": "db:Lucy:Cyberpunk Edgerunners",
+      "nextIndex": 254
     },
     "meta": {
-      "source": "Darling in the Franxx",
-      "fanbase": 186437,
-      "vibe": "DEADLY",
+      "source": "Cyberpunk Edgerunners",
+      "fanbase": 217233,
+      "vibe": "SEDUCTIVE",
       "rating": "POPULAR",
-      "age": "23",
+      "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "She's the main character's \"weird\" neighbour whom he keeps a big secret that ca…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/41564.jpg"
+      "bio": "Netrunner",
+      "description": "Moon-dreaming netrunner",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584408491009777745/waifu-69e60c3db6275b34416999b1.png?ex=6b29eae5&is=6b289965&hm=b8fa93fb3b32e751169503b7b35f3f965fe9f1876a5f845207bab96d7175b798&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584568920868913152/waifu-1462c1e799f9fc87b7a5c8cf.png?ex=6b2a804e&is=6b292ece&hm=c1985ad0272f12d398c9546d3098a14b37ed3165562b2272f08a4af034350007&"
   }
 }
