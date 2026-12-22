@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Navia:Genshin Impact",
-  "lastName": "Navia",
-  "index": 6,
+  "lastId": "db:Rosaria:Genshin Impact",
+  "lastName": "Rosaria",
+  "index": 16,
   "recent": [
+    "db:Rosaria:Genshin Impact",
     "db:Navia:Genshin Impact",
     "db:Lucy:Cyberpunk Edgerunners",
     "db:Ikuno:Darling in the Franxx",
@@ -36,14 +37,13 @@
     "db:Bronya:Honkai Star Rail",
     "db:Taoqi:Wuthering Waves",
     "db:Rosa:Bayonetta",
-    "db:Jane Doe:Zenless Zone Zero",
-    "db:Makoto Niijima:Persona 5"
+    "db:Jane Doe:Zenless Zone Zero"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-21T23:55:12.282Z",
+  "updatedAt": "2026-12-22T04:55:06.613Z",
   "cached": {
     "character": {
-      "name": "Navia",
+      "name": "Rosaria",
       "source": "Genshin Impact",
       "universe": "GACHA",
       "image": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Navia:Genshin Impact",
-      "nextIndex": 6
+      "globalId": "db:Rosaria:Genshin Impact",
+      "nextIndex": 16
     },
     "meta": {
       "source": "Genshin Impact",
-      "fanbase": 532878,
-      "vibe": "INTENSE",
+      "fanbase": 572208,
+      "vibe": "DOMINANT",
       "rating": "LEGENDARY",
-      "age": "Unknown",
+      "age": "8",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "An orphan adopted into the Agnus family to serve as a stand-in for the Duke's s…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b263449-gi3v66ZrYzUx.jpg"
+      "description": "In a land of idiots, surely a wizard could prove to rise above the mind numbing…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b319048-6TSNZieKkCcX.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584720926992236606/waifu-cb8cb73951238a581e5c4cd0.png?ex=6b2b0ddf&is=6b29bc5f&hm=12b9d3cc3b691a73c0fa8b01611f05358c120e03bbdc8473bb5801b0bed7eb6a&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584796401299361812/waifu-f26f952870b343fc31498114.png?ex=6b2b542a&is=6b2a02aa&hm=fa955fe93184a397376a68f2881c16cf52bc623baad98dc36562722e0fd6aee3&"
   }
 }
