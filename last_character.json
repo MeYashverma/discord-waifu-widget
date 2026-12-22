@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Rosaria:Genshin Impact",
-  "lastName": "Rosaria",
-  "index": 16,
+  "lastId": "db:Cana Alberona:Fairy Tail",
+  "lastName": "Cana Alberona",
+  "index": 109,
   "recent": [
+    "db:Cana Alberona:Fairy Tail",
     "db:Rosaria:Genshin Impact",
     "db:Navia:Genshin Impact",
     "db:Lucy:Cyberpunk Edgerunners",
@@ -36,36 +37,35 @@
     "db:Zhu Yuan:Zenless Zone Zero",
     "db:Bronya:Honkai Star Rail",
     "db:Taoqi:Wuthering Waves",
-    "db:Rosa:Bayonetta",
-    "db:Jane Doe:Zenless Zone Zero"
+    "db:Rosa:Bayonetta"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-22T04:55:06.613Z",
+  "updatedAt": "2026-12-22T13:12:41.679Z",
   "cached": {
     "character": {
-      "name": "Rosaria",
-      "source": "Genshin Impact",
-      "universe": "GACHA",
+      "name": "Cana Alberona",
+      "source": "Fairy Tail",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Rosaria:Genshin Impact",
-      "nextIndex": 16
+      "globalId": "db:Cana Alberona:Fairy Tail",
+      "nextIndex": 109
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 572208,
-      "vibe": "DOMINANT",
-      "rating": "LEGENDARY",
-      "age": "8",
+      "source": "Fairy Tail",
+      "fanbase": 190809,
+      "vibe": "SEDUCTIVE",
+      "rating": "POPULAR",
+      "age": "18-20",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "In a land of idiots, surely a wizard could prove to rise above the mind numbing…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b319048-6TSNZieKkCcX.png"
+      "description": "A member of the Fairy Tail guild who uses a type of card magic",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8296-QdKicnM0gSGN.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584796401299361812/waifu-f26f952870b343fc31498114.png?ex=6b2b542a&is=6b2a02aa&hm=fa955fe93184a397376a68f2881c16cf52bc623baad98dc36562722e0fd6aee3&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1584921622265991400/waifu-b51aa2b63f6fa053f000117f.png?ex=6b2bc8c9&is=6b2a7749&hm=a5d289cd45769549b3d99625661ed23aa6345ebb20b050fc0e6e339970821050&"
   }
 }
