@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Grace Howard:Zenless Zone Zero",
-  "lastName": "Grace Howard",
-  "index": 34,
+  "lastId": "db:Rosa:Bayonetta",
+  "lastName": "Rosa",
+  "index": 262,
   "recent": [
+    "db:Rosa:Bayonetta",
     "db:Grace Howard:Zenless Zone Zero",
     "db:Cana Alberona:Fairy Tail",
     "db:Rosaria:Genshin Impact",
@@ -36,36 +37,35 @@
     "db:Utahime Iori:Jujutsu Kaisen",
     "db:Belfast:Azur Lane",
     "db:Zhu Yuan:Zenless Zone Zero",
-    "db:Bronya:Honkai Star Rail",
-    "db:Taoqi:Wuthering Waves"
+    "db:Bronya:Honkai Star Rail"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-22T22:38:43.896Z",
+  "updatedAt": "2026-12-23T04:05:13.869Z",
   "cached": {
     "character": {
-      "name": "Grace Howard",
-      "source": "Zenless Zone Zero",
-      "universe": "GACHA",
+      "name": "Rosa",
+      "source": "Bayonetta",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Grace Howard:Zenless Zone Zero",
-      "nextIndex": 34
+      "globalId": "db:Rosa:Bayonetta",
+      "nextIndex": 262
     },
     "meta": {
-      "source": "Zenless Zone Zero",
-      "fanbase": 243508,
-      "vibe": "WHOLESOME",
-      "rating": "ICONIC",
-      "age": "Unknown",
-      "blood": "Unknown",
-      "bio": "Character",
-      "description": "Grace is 26 when the story starts",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/40701.jpg"
+      "source": "Bayonetta",
+      "fanbase": 204683,
+      "vibe": "SEDUCTIVE",
+      "rating": "POPULAR",
+      "age": "15-29",
+      "blood": "A",
+      "bio": "Mage",
+      "description": "Race: Human Zanpakutou: Relatives: , , and Ichigo Kurosaki is an orange haired …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585064070988435627/waifu-c150cafb7fc1cb78b40a76b9.png?ex=6b2c4d73&is=6b2afbf3&hm=ec438cf196739953861e8d726b1ddd5e8bc7726c84e9e0ab377a68ffcaf5aed3&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585146236451815434/waifu-2edf87f59661c10a16bc88cb.png?ex=6b2c99f9&is=6b2b4879&hm=3d02d14e2bc338809d6f8421e76252a34fcc3b275f20e45d6d2a1da530941efa&"
   }
 }
