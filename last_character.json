@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Citlali:Genshin Impact",
-  "lastName": "Citlali",
-  "index": 20,
+  "lastId": "db:Nami:One Piece",
+  "lastName": "Nami",
+  "index": 164,
   "recent": [
+    "db:Nami:One Piece",
     "db:Citlali:Genshin Impact",
     "db:Rosa:Bayonetta",
     "db:Grace Howard:Zenless Zone Zero",
@@ -36,36 +37,35 @@
     "db:Konan:Naruto",
     "db:Irelia:League of Legends",
     "db:Utahime Iori:Jujutsu Kaisen",
-    "db:Belfast:Azur Lane",
-    "db:Zhu Yuan:Zenless Zone Zero"
+    "db:Belfast:Azur Lane"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-23T12:54:11.096Z",
+  "updatedAt": "2026-12-23T22:25:36.242Z",
   "cached": {
     "character": {
-      "name": "Citlali",
-      "source": "Genshin Impact",
-      "universe": "GACHA",
+      "name": "Nami",
+      "source": "One Piece",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Citlali:Genshin Impact",
-      "nextIndex": 20
+      "globalId": "db:Nami:One Piece",
+      "nextIndex": 164
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 550047,
-      "vibe": "TSUNDERE",
+      "source": "One Piece",
+      "fanbase": 631198,
+      "vibe": "YANDERE",
       "rating": "LEGENDARY",
-      "age": "Unknown",
-      "blood": "Unknown",
+      "age": "18-",
+      "blood": "X",
       "bio": "Character",
-      "description": "A legendary shaman from the Masters of the Night-Wind, known throughout Natlan …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b383123-Ba9s0dyLDHCC.png"
+      "description": "Position: Navigator Bounty: 366,000,000 Nami is the third person to align herse…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585279352470503465/waifu-1c7bdbbebd3ca5a464e333e9.png?ex=6b2d15f2&is=6b2bc472&hm=120aa98d8492dcedcd0aeeec5c640b9eefa30a7d8388db234f04859ddb37b732&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585423154996846673/waifu-be7ef75e4341a34d5c8396c1.png?ex=6b2d9bdf&is=6b2c4a5f&hm=0f04bd0ee4fba28e8b92b60ccd4ec82d1b84cedfa480dfde5332ef484377a736&"
   }
 }
