@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Mika:Blue Archive",
-  "lastName": "Mika",
-  "index": 68,
+  "lastId": "db:Ryuko Matoi:Kill la Kill",
+  "lastName": "Ryuko Matoi",
+  "index": 300,
   "recent": [
+    "db:Ryuko Matoi:Kill la Kill",
     "db:Mika:Blue Archive",
     "db:Nami:One Piece",
     "db:Citlali:Genshin Impact",
@@ -36,36 +37,35 @@
     "db:Yoruichi Shihouin:Bleach",
     "db:Crusch Karsten:Re:Zero",
     "db:Konan:Naruto",
-    "db:Irelia:League of Legends",
-    "db:Utahime Iori:Jujutsu Kaisen"
+    "db:Irelia:League of Legends"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-24T04:12:13.651Z",
+  "updatedAt": "2026-12-24T12:58:09.675Z",
   "cached": {
     "character": {
-      "name": "Mika",
-      "source": "Blue Archive",
-      "universe": "GACHA",
+      "name": "Ryuko Matoi",
+      "source": "Kill la Kill",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Mika:Blue Archive",
-      "nextIndex": 68
+      "globalId": "db:Ryuko Matoi:Kill la Kill",
+      "nextIndex": 300
     },
     "meta": {
-      "source": "Blue Archive",
-      "fanbase": 189301,
-      "vibe": "SEDUCTIVE",
-      "rating": "POPULAR",
-      "age": "15-",
+      "source": "Kill la Kill",
+      "fanbase": 253358,
+      "vibe": "YANDERE",
+      "rating": "ICONIC",
+      "age": "17",
       "blood": "Unknown",
-      "bio": "Soldier",
-      "description": "Position: 104th Training Corps, Survey Corps Relatives: , , , , Mikasa is Eren …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
+      "bio": "Student",
+      "description": "She transfers into Honnouji Academy as a second-year student, an Academy ruled …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b83797-ix0Cl5OMfV22.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585510385581162576/waifu-2339a4446a0ade62b0531d98.png?ex=6b2ded1d&is=6b2c9b9d&hm=c9608107c55d0270801bc5337f297da2b744115b53fb35a7a1f77ba2eae60e8c&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585642740581142559/waifu-9ff91b4a59bc3f8b3966fa2f.png?ex=6b2e6861&is=6b2d16e1&hm=b16510275fce765dbec512621c15d1d0cbc1efdcfc34af8320080bdb16ade4cd&"
   }
 }
