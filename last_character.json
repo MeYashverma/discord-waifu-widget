@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Nami:One Piece",
-  "lastName": "Nami",
-  "index": 164,
+  "lastId": "db:Mika:Blue Archive",
+  "lastName": "Mika",
+  "index": 68,
   "recent": [
+    "db:Mika:Blue Archive",
     "db:Nami:One Piece",
     "db:Citlali:Genshin Impact",
     "db:Rosa:Bayonetta",
@@ -36,36 +37,35 @@
     "db:Crusch Karsten:Re:Zero",
     "db:Konan:Naruto",
     "db:Irelia:League of Legends",
-    "db:Utahime Iori:Jujutsu Kaisen",
-    "db:Belfast:Azur Lane"
+    "db:Utahime Iori:Jujutsu Kaisen"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-23T22:25:36.242Z",
+  "updatedAt": "2026-12-24T04:12:13.651Z",
   "cached": {
     "character": {
-      "name": "Nami",
-      "source": "One Piece",
-      "universe": "ANIME",
+      "name": "Mika",
+      "source": "Blue Archive",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Nami:One Piece",
-      "nextIndex": 164
+      "globalId": "db:Mika:Blue Archive",
+      "nextIndex": 68
     },
     "meta": {
-      "source": "One Piece",
-      "fanbase": 631198,
-      "vibe": "YANDERE",
-      "rating": "LEGENDARY",
-      "age": "18-",
-      "blood": "X",
-      "bio": "Character",
-      "description": "Position: Navigator Bounty: 366,000,000 Nami is the third person to align herse…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
+      "source": "Blue Archive",
+      "fanbase": 189301,
+      "vibe": "SEDUCTIVE",
+      "rating": "POPULAR",
+      "age": "15-",
+      "blood": "Unknown",
+      "bio": "Soldier",
+      "description": "Position: 104th Training Corps, Survey Corps Relatives: , , , , Mikasa is Eren …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585423154996846673/waifu-be7ef75e4341a34d5c8396c1.png?ex=6b2d9bdf&is=6b2c4a5f&hm=0f04bd0ee4fba28e8b92b60ccd4ec82d1b84cedfa480dfde5332ef484377a736&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585510385581162576/waifu-2339a4446a0ade62b0531d98.png?ex=6b2ded1d&is=6b2c9b9d&hm=c9608107c55d0270801bc5337f297da2b744115b53fb35a7a1f77ba2eae60e8c&"
   }
 }
