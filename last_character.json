@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Nia Honjo:Date A Live",
-  "lastName": "Nia Honjo",
-  "index": 103,
+  "lastId": "db:Anna Williams:Tekken",
+  "lastName": "Anna Williams",
+  "index": 253,
   "recent": [
+    "db:Anna Williams:Tekken",
     "db:Nia Honjo:Date A Live",
     "db:Samus Aran:Metroid",
     "db:Akame:Akame ga Kill!",
@@ -36,36 +37,35 @@
     "db:Kokoro:Darling in the Franxx",
     "db:Ellen Joe:Zenless Zone Zero",
     "db:Kotori Itsuka:Date A Live",
-    "db:Raiden Shogun:Genshin Impact",
-    "db:Yoruichi Shihouin:Bleach"
+    "db:Raiden Shogun:Genshin Impact"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-25T12:51:20.498Z",
+  "updatedAt": "2026-12-25T22:19:05.896Z",
   "cached": {
     "character": {
-      "name": "Nia Honjo",
-      "source": "Date A Live",
-      "universe": "ANIME",
+      "name": "Anna Williams",
+      "source": "Tekken",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Nia Honjo:Date A Live",
-      "nextIndex": 103
+      "globalId": "db:Anna Williams:Tekken",
+      "nextIndex": 253
     },
     "meta": {
-      "source": "Date A Live",
-      "fanbase": 261684,
-      "vibe": "DOMINANT",
+      "source": "Tekken",
+      "fanbase": 249925,
+      "vibe": "TSUNDERE",
       "rating": "ICONIC",
-      "age": "18-19",
+      "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "cm Angel: Rasiel She is the ninth Spirit to appear in the series",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b140724-ScgftsvFdCVZ.png"
+      "bio": "Assassin",
+      "description": "Anna Williams is a character in the Tekken series",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/8429.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586003412678606919/waifu-e052f68a56082cc3cad72cb1.png?ex=6b2fb848&is=6b2e66c8&hm=addb89f14f7a0d1d028bac62c269dd591c78a2c0d63a273528b0f14013f7d284&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586146292969635920/waifu-75159c1273272f839d7f4e8d.png?ex=6b303d59&is=6b2eebd9&hm=4189452341daea376744b9fd7878dc212a1a0685f5e2a5953fb2e2b38e4cf151&"
   }
 }
