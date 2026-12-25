@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Akame:Akame ga Kill!",
-  "lastName": "Akame",
-  "index": 159,
+  "lastId": "db:Samus Aran:Metroid",
+  "lastName": "Samus Aran",
+  "index": 264,
   "recent": [
+    "db:Samus Aran:Metroid",
     "db:Akame:Akame ga Kill!",
     "db:Ryuko Matoi:Kill la Kill",
     "db:Mika:Blue Archive",
@@ -36,36 +37,35 @@
     "db:Kotori Itsuka:Date A Live",
     "db:Raiden Shogun:Genshin Impact",
     "db:Yoruichi Shihouin:Bleach",
-    "db:Crusch Karsten:Re:Zero",
-    "db:Konan:Naruto"
+    "db:Crusch Karsten:Re:Zero"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-24T22:20:59.715Z",
+  "updatedAt": "2026-12-25T03:55:14.672Z",
   "cached": {
     "character": {
-      "name": "Akame",
-      "source": "Akame ga Kill!",
-      "universe": "ANIME",
+      "name": "Samus Aran",
+      "source": "Metroid",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Akame:Akame ga Kill!",
-      "nextIndex": 159
+      "globalId": "db:Samus Aran:Metroid",
+      "nextIndex": 264
     },
     "meta": {
-      "source": "Akame ga Kill!",
-      "fanbase": 218820,
-      "vibe": "ELEGANT",
+      "source": "Metroid",
+      "fanbase": 212966,
+      "vibe": "INTENSE",
       "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Assassin",
-      "description": "Akame is one of the members of the Assassin's group, Night Raid",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
+      "bio": "Hunter",
+      "description": "Samus is a bounty hunter",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11998-akZrClzG6mrR.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585784383036457061/waifu-d0d27c51088b43b51c6195fa.png?ex=6b2eec4b&is=6b2d9acb&hm=f0372033faf2bb4b99fc5cdbea3399d5ae87648ed5fd10dbbc1a73e58128a0ba&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585868499299999805/waifu-3e6132f64819d61e924a76bd.png?ex=6b2f3aa2&is=6b2de922&hm=7fb57745a0e67f4c0cec9a16d46fc1167d2029ffdbcf39e24d7d124a93ad8c28&"
   }
 }
