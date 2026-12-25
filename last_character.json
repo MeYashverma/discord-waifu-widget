@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Samus Aran:Metroid",
-  "lastName": "Samus Aran",
-  "index": 264,
+  "lastId": "db:Nia Honjo:Date A Live",
+  "lastName": "Nia Honjo",
+  "index": 103,
   "recent": [
+    "db:Nia Honjo:Date A Live",
     "db:Samus Aran:Metroid",
     "db:Akame:Akame ga Kill!",
     "db:Ryuko Matoi:Kill la Kill",
@@ -36,36 +37,35 @@
     "db:Ellen Joe:Zenless Zone Zero",
     "db:Kotori Itsuka:Date A Live",
     "db:Raiden Shogun:Genshin Impact",
-    "db:Yoruichi Shihouin:Bleach",
-    "db:Crusch Karsten:Re:Zero"
+    "db:Yoruichi Shihouin:Bleach"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-25T03:55:14.672Z",
+  "updatedAt": "2026-12-25T12:51:20.498Z",
   "cached": {
     "character": {
-      "name": "Samus Aran",
-      "source": "Metroid",
-      "universe": "GAME",
+      "name": "Nia Honjo",
+      "source": "Date A Live",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Samus Aran:Metroid",
-      "nextIndex": 264
+      "globalId": "db:Nia Honjo:Date A Live",
+      "nextIndex": 103
     },
     "meta": {
-      "source": "Metroid",
-      "fanbase": 212966,
-      "vibe": "INTENSE",
-      "rating": "POPULAR",
-      "age": "Unknown",
+      "source": "Date A Live",
+      "fanbase": 261684,
+      "vibe": "DOMINANT",
+      "rating": "ICONIC",
+      "age": "18-19",
       "blood": "Unknown",
-      "bio": "Hunter",
-      "description": "Samus is a bounty hunter",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11998-akZrClzG6mrR.jpg"
+      "bio": "Character",
+      "description": "cm Angel: Rasiel She is the ninth Spirit to appear in the series",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b140724-ScgftsvFdCVZ.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1585868499299999805/waifu-3e6132f64819d61e924a76bd.png?ex=6b2f3aa2&is=6b2de922&hm=7fb57745a0e67f4c0cec9a16d46fc1167d2029ffdbcf39e24d7d124a93ad8c28&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586003412678606919/waifu-e052f68a56082cc3cad72cb1.png?ex=6b2fb848&is=6b2e66c8&hm=addb89f14f7a0d1d028bac62c269dd591c78a2c0d63a273528b0f14013f7d284&"
   }
 }
