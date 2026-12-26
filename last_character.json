@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Bayonetta:Bayonetta",
-  "lastName": "Bayonetta",
-  "index": 259,
+  "lastId": "db:Nilou:Genshin Impact",
+  "lastName": "Nilou",
+  "index": 10,
   "recent": [
+    "db:Nilou:Genshin Impact",
     "db:Bayonetta:Bayonetta",
     "db:Anna Williams:Tekken",
     "db:Nia Honjo:Date A Live",
@@ -36,36 +37,35 @@
     "db:Reina Mishima:Tekken 8",
     "db:Lulu:Final Fantasy X",
     "db:Kokoro:Darling in the Franxx",
-    "db:Ellen Joe:Zenless Zone Zero",
-    "db:Kotori Itsuka:Date A Live"
+    "db:Ellen Joe:Zenless Zone Zero"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-26T03:53:28.303Z",
+  "updatedAt": "2026-12-26T12:08:46.484Z",
   "cached": {
     "character": {
-      "name": "Bayonetta",
-      "source": "Bayonetta",
-      "universe": "GAME",
+      "name": "Nilou",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Bayonetta:Bayonetta",
-      "nextIndex": 259
+      "globalId": "db:Nilou:Genshin Impact",
+      "nextIndex": 10
     },
     "meta": {
-      "source": "Bayonetta",
-      "fanbase": 193245,
-      "vibe": "LOYAL",
-      "rating": "POPULAR",
+      "source": "Genshin Impact",
+      "fanbase": 524170,
+      "vibe": "MYSTERIOUS",
+      "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Witch",
-      "description": "Umbra Witch",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87496-pBhFLnxrCi7y.jpg"
+      "bio": "Character",
+      "description": "Nilou from Genshin Impact",
+      "image": "https://nekos.best/api/v2/waifu/8b87d888-2169-4ab2-8761-4a1e2e421571.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586230440631468113/waifu-899e22adcb30eb6578ce95dd.png?ex=6b308bb7&is=6b2f3a37&hm=d922273705d5dcbf313fed9fad2951789c57917dfc5ed3232d46b8baa755a830&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586355085536010342/waifu-4656199c9af446a1e4892406.png?ex=6b30ffcd&is=6b2fae4d&hm=f9d767b1a1a83085c05661777afce5946c57b63f9fcdbb93932cf3c2bd3d0a44&"
   }
 }
