@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Nilou:Genshin Impact",
-  "lastName": "Nilou",
-  "index": 10,
+  "lastId": "db:Tatsumaki:One Punch Man",
+  "lastName": "Tatsumaki",
+  "index": 297,
   "recent": [
+    "db:Tatsumaki:One Punch Man",
     "db:Nilou:Genshin Impact",
     "db:Bayonetta:Bayonetta",
     "db:Anna Williams:Tekken",
@@ -36,36 +37,35 @@
     "db:Ada Wong:Resident Evil",
     "db:Reina Mishima:Tekken 8",
     "db:Lulu:Final Fantasy X",
-    "db:Kokoro:Darling in the Franxx",
-    "db:Ellen Joe:Zenless Zone Zero"
+    "db:Kokoro:Darling in the Franxx"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-26T12:08:46.484Z",
+  "updatedAt": "2026-12-26T21:13:53.498Z",
   "cached": {
     "character": {
-      "name": "Nilou",
-      "source": "Genshin Impact",
-      "universe": "GACHA",
+      "name": "Tatsumaki",
+      "source": "One Punch Man",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Nilou:Genshin Impact",
-      "nextIndex": 10
+      "globalId": "db:Tatsumaki:One Punch Man",
+      "nextIndex": 297
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 524170,
-      "vibe": "MYSTERIOUS",
-      "rating": "LEGENDARY",
-      "age": "Unknown",
+      "source": "One Punch Man",
+      "fanbase": 214102,
+      "vibe": "WHOLESOME",
+      "rating": "POPULAR",
+      "age": "28",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Nilou from Genshin Impact",
-      "image": "https://nekos.best/api/v2/waifu/8b87d888-2169-4ab2-8761-4a1e2e421571.png"
+      "description": "Race: Human Abilities: Psychokinesis Occupation: Superhero Level: S-Class; Rank…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81929-WPVp2LQoWgkc.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586355085536010342/waifu-4656199c9af446a1e4892406.png?ex=6b30ffcd&is=6b2fae4d&hm=f9d767b1a1a83085c05661777afce5946c57b63f9fcdbb93932cf3c2bd3d0a44&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586492271786725608/waifu-cf9249a9bab7baea20710df9.png?ex=6b317f91&is=6b302e11&hm=125df8f609d35327e74845cf555e88be7114b7731ca17de351b9fe39172ea430&"
   }
 }
