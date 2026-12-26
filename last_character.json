@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Anna Williams:Tekken",
-  "lastName": "Anna Williams",
-  "index": 253,
+  "lastId": "db:Bayonetta:Bayonetta",
+  "lastName": "Bayonetta",
+  "index": 259,
   "recent": [
+    "db:Bayonetta:Bayonetta",
     "db:Anna Williams:Tekken",
     "db:Nia Honjo:Date A Live",
     "db:Samus Aran:Metroid",
@@ -36,15 +37,14 @@
     "db:Lulu:Final Fantasy X",
     "db:Kokoro:Darling in the Franxx",
     "db:Ellen Joe:Zenless Zone Zero",
-    "db:Kotori Itsuka:Date A Live",
-    "db:Raiden Shogun:Genshin Impact"
+    "db:Kotori Itsuka:Date A Live"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-25T22:19:05.896Z",
+  "updatedAt": "2026-12-26T03:53:28.303Z",
   "cached": {
     "character": {
-      "name": "Anna Williams",
-      "source": "Tekken",
+      "name": "Bayonetta",
+      "source": "Bayonetta",
       "universe": "GAME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Anna Williams:Tekken",
-      "nextIndex": 253
+      "globalId": "db:Bayonetta:Bayonetta",
+      "nextIndex": 259
     },
     "meta": {
-      "source": "Tekken",
-      "fanbase": 249925,
-      "vibe": "TSUNDERE",
-      "rating": "ICONIC",
+      "source": "Bayonetta",
+      "fanbase": 193245,
+      "vibe": "LOYAL",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Assassin",
-      "description": "Anna Williams is a character in the Tekken series",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/8429.jpg"
+      "bio": "Witch",
+      "description": "Umbra Witch",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b87496-pBhFLnxrCi7y.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586146292969635920/waifu-75159c1273272f839d7f4e8d.png?ex=6b303d59&is=6b2eebd9&hm=4189452341daea376744b9fd7878dc212a1a0685f5e2a5953fb2e2b38e4cf151&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586230440631468113/waifu-899e22adcb30eb6578ce95dd.png?ex=6b308bb7&is=6b2f3a37&hm=d922273705d5dcbf313fed9fad2951789c57917dfc5ed3232d46b8baa755a830&"
   }
 }
