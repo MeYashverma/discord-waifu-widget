@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Tatsumaki:One Punch Man",
-  "lastName": "Tatsumaki",
-  "index": 297,
+  "lastId": "db:Tamayo:Demon Slayer",
+  "lastName": "Tamayo",
+  "index": 119,
   "recent": [
+    "db:Tamayo:Demon Slayer",
     "db:Tatsumaki:One Punch Man",
     "db:Nilou:Genshin Impact",
     "db:Bayonetta:Bayonetta",
@@ -36,15 +37,14 @@
     "db:Koneko Toujou:High School DxD",
     "db:Ada Wong:Resident Evil",
     "db:Reina Mishima:Tekken 8",
-    "db:Lulu:Final Fantasy X",
-    "db:Kokoro:Darling in the Franxx"
+    "db:Lulu:Final Fantasy X"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-26T21:13:53.498Z",
+  "updatedAt": "2026-12-27T03:32:33.159Z",
   "cached": {
     "character": {
-      "name": "Tatsumaki",
-      "source": "One Punch Man",
+      "name": "Tamayo",
+      "source": "Demon Slayer",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Tatsumaki:One Punch Man",
-      "nextIndex": 297
+      "globalId": "db:Tamayo:Demon Slayer",
+      "nextIndex": 119
     },
     "meta": {
-      "source": "One Punch Man",
-      "fanbase": 214102,
-      "vibe": "WHOLESOME",
-      "rating": "POPULAR",
-      "age": "28",
+      "source": "Demon Slayer",
+      "fanbase": 534805,
+      "vibe": "TSUNDERE",
+      "rating": "LEGENDARY",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Race: Human Abilities: Psychokinesis Occupation: Superhero Level: S-Class; Rank…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81929-WPVp2LQoWgkc.png"
+      "description": "cm Tamayo is a doctor and close ally of",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138847-rOwIPLKaR5Ux.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586492271786725608/waifu-cf9249a9bab7baea20710df9.png?ex=6b317f91&is=6b302e11&hm=125df8f609d35327e74845cf555e88be7114b7731ca17de351b9fe39172ea430&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586587564650008688/waifu-d8c722346207ee28b0198ed2.png?ex=6b31d850&is=6b3086d0&hm=bb9849ddfd8913bd1fa8c7523e8b075b09b85e8702ae9410a8eb7774acaf26d1&"
   }
 }
