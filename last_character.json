@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Tamayo:Demon Slayer",
-  "lastName": "Tamayo",
-  "index": 119,
+  "lastId": "db:Kallen Kozuki:Code Geass",
+  "lastName": "Kallen Kozuki",
+  "index": 188,
   "recent": [
+    "db:Kallen Kozuki:Code Geass",
     "db:Tamayo:Demon Slayer",
     "db:Tatsumaki:One Punch Man",
     "db:Nilou:Genshin Impact",
@@ -36,15 +37,14 @@
     "db:Scarlet:Nikke",
     "db:Koneko Toujou:High School DxD",
     "db:Ada Wong:Resident Evil",
-    "db:Reina Mishima:Tekken 8",
-    "db:Lulu:Final Fantasy X"
+    "db:Reina Mishima:Tekken 8"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-27T03:32:33.159Z",
+  "updatedAt": "2026-12-27T12:23:11.309Z",
   "cached": {
     "character": {
-      "name": "Tamayo",
-      "source": "Demon Slayer",
+      "name": "Kallen Kozuki",
+      "source": "Code Geass",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Tamayo:Demon Slayer",
-      "nextIndex": 119
+      "globalId": "db:Kallen Kozuki:Code Geass",
+      "nextIndex": 188
     },
     "meta": {
-      "source": "Demon Slayer",
-      "fanbase": 534805,
-      "vibe": "TSUNDERE",
-      "rating": "LEGENDARY",
+      "source": "Code Geass",
+      "fanbase": 236777,
+      "vibe": "SEDUCTIVE",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "cm Tamayo is a doctor and close ally of",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138847-rOwIPLKaR5Ux.jpg"
+      "description": "Kallen Kozuki from Code Geass",
+      "image": "https://media.kitsu.app/characters/images/25576/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586587564650008688/waifu-d8c722346207ee28b0198ed2.png?ex=6b31d850&is=6b3086d0&hm=bb9849ddfd8913bd1fa8c7523e8b075b09b85e8702ae9410a8eb7774acaf26d1&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586721103227920434/waifu-11a6a21c3d2c6c635384a78f.png?ex=6b3254ae&is=6b31032e&hm=f466438c3c0fcaa6f28c947f4adef8fa983b894842fba77e6b9ea5102c697aef&"
   }
 }
