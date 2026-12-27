@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Kallen Kozuki:Code Geass",
-  "lastName": "Kallen Kozuki",
-  "index": 188,
+  "lastId": "db:Ultear Milkovich:Fairy Tail",
+  "lastName": "Ultear Milkovich",
+  "index": 111,
   "recent": [
+    "db:Ultear Milkovich:Fairy Tail",
     "db:Kallen Kozuki:Code Geass",
     "db:Tamayo:Demon Slayer",
     "db:Tatsumaki:One Punch Man",
@@ -36,15 +37,14 @@
     "db:Misa Amane:Death Note",
     "db:Scarlet:Nikke",
     "db:Koneko Toujou:High School DxD",
-    "db:Ada Wong:Resident Evil",
-    "db:Reina Mishima:Tekken 8"
+    "db:Ada Wong:Resident Evil"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-27T12:23:11.309Z",
+  "updatedAt": "2026-12-27T21:42:19.991Z",
   "cached": {
     "character": {
-      "name": "Kallen Kozuki",
-      "source": "Code Geass",
+      "name": "Ultear Milkovich",
+      "source": "Fairy Tail",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Kallen Kozuki:Code Geass",
-      "nextIndex": 188
+      "globalId": "db:Ultear Milkovich:Fairy Tail",
+      "nextIndex": 111
     },
     "meta": {
-      "source": "Code Geass",
-      "fanbase": 236777,
-      "vibe": "SEDUCTIVE",
-      "rating": "ICONIC",
+      "source": "Fairy Tail",
+      "fanbase": 206185,
+      "vibe": "LOYAL",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Kallen Kozuki from Code Geass",
-      "image": "https://media.kitsu.app/characters/images/25576/original.jpg"
+      "description": "Ultear is introduced as a member of the Magic Council who apparently works for",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23842-0pvskZRARN4y.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586721103227920434/waifu-11a6a21c3d2c6c635384a78f.png?ex=6b3254ae&is=6b31032e&hm=f466438c3c0fcaa6f28c947f4adef8fa983b894842fba77e6b9ea5102c697aef&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586861814828765194/waifu-d85c8d0be630766170ee204e.png?ex=6b32d7bb&is=6b31863b&hm=64e2f90993c2001aef8638a8861470d93169f289fb94aeb4fabc8c11458eb380&"
   }
 }
