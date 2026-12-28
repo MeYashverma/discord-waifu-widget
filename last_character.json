@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ultear Milkovich:Fairy Tail",
-  "lastName": "Ultear Milkovich",
-  "index": 111,
+  "lastId": "db:Ishtar:Fate Series",
+  "lastName": "Ishtar",
+  "index": 208,
   "recent": [
+    "db:Ishtar:Fate Series",
     "db:Ultear Milkovich:Fairy Tail",
     "db:Kallen Kozuki:Code Geass",
     "db:Tamayo:Demon Slayer",
@@ -36,15 +37,14 @@
     "db:Princess Zelda:The Legend of Zelda",
     "db:Misa Amane:Death Note",
     "db:Scarlet:Nikke",
-    "db:Koneko Toujou:High School DxD",
-    "db:Ada Wong:Resident Evil"
+    "db:Koneko Toujou:High School DxD"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-27T21:42:19.991Z",
+  "updatedAt": "2026-12-28T03:57:10.653Z",
   "cached": {
     "character": {
-      "name": "Ultear Milkovich",
-      "source": "Fairy Tail",
+      "name": "Ishtar",
+      "source": "Fate Series",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ultear Milkovich:Fairy Tail",
-      "nextIndex": 111
+      "globalId": "db:Ishtar:Fate Series",
+      "nextIndex": 208
     },
     "meta": {
-      "source": "Fairy Tail",
-      "fanbase": 206185,
+      "source": "Fate Series",
+      "fanbase": 228599,
       "vibe": "LOYAL",
-      "rating": "POPULAR",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "Ultear is introduced as a member of the Magic Council who apparently works for",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23842-0pvskZRARN4y.png"
+      "bio": "Goddess",
+      "description": "cm Ishtar is the goddess of beauty, good harvests, war, lust, discord, and fert…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135743-K9rrQKqxWB5q.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586861814828765194/waifu-d85c8d0be630766170ee204e.png?ex=6b32d7bb&is=6b31863b&hm=64e2f90993c2001aef8638a8861470d93169f289fb94aeb4fabc8c11458eb380&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586956149914337403/waifu-141ac2da7684f17f1e7b79ab.png?ex=6b332f96&is=6b31de16&hm=800f131aee6bda76a7eb10c1c14065dd19b7bc0789dce27880660f10ef46826e&"
   }
 }
