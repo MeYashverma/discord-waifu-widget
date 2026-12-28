@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ishtar:Fate Series",
-  "lastName": "Ishtar",
-  "index": 208,
+  "lastId": "db:Echidna:Re:Zero",
+  "lastName": "Echidna",
+  "index": 84,
   "recent": [
+    "db:Echidna:Re:Zero",
     "db:Ishtar:Fate Series",
     "db:Ultear Milkovich:Fairy Tail",
     "db:Kallen Kozuki:Code Geass",
@@ -36,15 +37,14 @@
     "db:Chun-Li:Street Fighter",
     "db:Princess Zelda:The Legend of Zelda",
     "db:Misa Amane:Death Note",
-    "db:Scarlet:Nikke",
-    "db:Koneko Toujou:High School DxD"
+    "db:Scarlet:Nikke"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-28T03:57:10.653Z",
+  "updatedAt": "2026-12-28T15:09:31.155Z",
   "cached": {
     "character": {
-      "name": "Ishtar",
-      "source": "Fate Series",
+      "name": "Echidna",
+      "source": "Re:Zero",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ishtar:Fate Series",
-      "nextIndex": 208
+      "globalId": "db:Echidna:Re:Zero",
+      "nextIndex": 84
     },
     "meta": {
-      "source": "Fate Series",
-      "fanbase": 228599,
-      "vibe": "LOYAL",
+      "source": "Re:Zero",
+      "fanbase": 235410,
+      "vibe": "INTENSE",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Goddess",
-      "description": "cm Ishtar is the goddess of beauty, good harvests, war, lust, discord, and fert…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135743-K9rrQKqxWB5q.jpg"
+      "bio": "Witch",
+      "description": "Echidna is one of the Witches of Sin, being the Witch of Greed",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129330-ZUtYw4n7N0uH.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1586956149914337403/waifu-141ac2da7684f17f1e7b79ab.png?ex=6b332f96&is=6b31de16&hm=800f131aee6bda76a7eb10c1c14065dd19b7bc0789dce27880660f10ef46826e&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587125349609898125/waifu-65d2c4edacc381c1bb2e4367.png?ex=6b33cd2a&is=6b327baa&hm=cf3d765e8cdaa5e08931763a7134792ec3d28afc5d582176aee6fa5d076c4594&"
   }
 }
