@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Shalltear Bloodfallen:Overlord",
-  "lastName": "Shalltear Bloodfallen",
-  "index": 198,
+  "lastId": "db:Raiden Shogun:Genshin Impact",
+  "lastName": "Raiden Shogun",
+  "index": 1,
   "recent": [
+    "db:Raiden Shogun:Genshin Impact",
     "db:Shalltear Bloodfallen:Overlord",
     "db:Fran:Final Fantasy XII",
     "db:Echidna:Re:Zero",
@@ -36,36 +37,35 @@
     "db:Marian:Nikke",
     "db:Rin Tohsaka:Fate/stay night",
     "db:Bulma:Dragon Ball",
-    "db:Chun-Li:Street Fighter",
-    "db:Princess Zelda:The Legend of Zelda"
+    "db:Chun-Li:Street Fighter"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-29T14:15:08.922Z",
+  "updatedAt": "2026-12-29T22:56:54.090Z",
   "cached": {
     "character": {
-      "name": "Shalltear Bloodfallen",
-      "source": "Overlord",
-      "universe": "ANIME",
+      "name": "Raiden Shogun",
+      "source": "Genshin Impact",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Shalltear Bloodfallen:Overlord",
-      "nextIndex": 198
+      "globalId": "db:Raiden Shogun:Genshin Impact",
+      "nextIndex": 1
     },
     "meta": {
-      "source": "Overlord",
-      "fanbase": 218838,
-      "vibe": "CONFIDENT",
-      "rating": "POPULAR",
+      "source": "Genshin Impact",
+      "fanbase": 512118,
+      "vibe": "DOMINANT",
+      "rating": "LEGENDARY",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "The Guardian of the First, Second, and Third floors of Nazarick, she has the fo…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89121-N8hzLH4nfWna.png"
+      "bio": "Archon",
+      "description": "Electro Archon of Inazuma",
+      "image": "https://media.kitsu.app/characters/images/65020/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587474053894119515/waifu-0016b31d14801cbd5d24151b.png?ex=6b3511ec&is=6b33c06c&hm=0bf95bb0149d7a4d5adf3c4de71a10a4ec5af43840ae7824c3c0cd7b3870d9cb&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587605358568804533/waifu-9cb4afa59a848b420bec987d.png?ex=6b358c35&is=6b343ab5&hm=d94859d25989a102cc2214d8a2e50ff019f0a5916c7304411dba5f3d2ff30c5d&"
   }
 }
