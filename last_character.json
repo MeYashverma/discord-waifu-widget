@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Fran:Final Fantasy XII",
-  "lastName": "Fran",
-  "index": 217,
+  "lastId": "db:Shalltear Bloodfallen:Overlord",
+  "lastName": "Shalltear Bloodfallen",
+  "index": 198,
   "recent": [
+    "db:Shalltear Bloodfallen:Overlord",
     "db:Fran:Final Fantasy XII",
     "db:Echidna:Re:Zero",
     "db:Ishtar:Fate Series",
@@ -36,36 +37,35 @@
     "db:Rin Tohsaka:Fate/stay night",
     "db:Bulma:Dragon Ball",
     "db:Chun-Li:Street Fighter",
-    "db:Princess Zelda:The Legend of Zelda",
-    "db:Misa Amane:Death Note"
+    "db:Princess Zelda:The Legend of Zelda"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-29T01:22:51.616Z",
+  "updatedAt": "2026-12-29T14:15:08.922Z",
   "cached": {
     "character": {
-      "name": "Fran",
-      "source": "Final Fantasy XII",
-      "universe": "JRPG",
+      "name": "Shalltear Bloodfallen",
+      "source": "Overlord",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Fran:Final Fantasy XII",
-      "nextIndex": 217
+      "globalId": "db:Shalltear Bloodfallen:Overlord",
+      "nextIndex": 198
     },
     "meta": {
-      "source": "Final Fantasy XII",
-      "fanbase": 218440,
-      "vibe": "DOMINANT",
+      "source": "Overlord",
+      "fanbase": 218838,
+      "vibe": "CONFIDENT",
       "rating": "POPULAR",
-      "age": "12-13",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Race: Beastman Species: Black Cat Class: Swordlord Fran is normally stoic and e…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127603-CixEdBk9ItUU.png"
+      "description": "The Guardian of the First, Second, and Third floors of Nazarick, she has the fo…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89121-N8hzLH4nfWna.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587279701653586022/waifu-88031dc10319b9a02b129c86.png?ex=6b345ceb&is=6b330b6b&hm=db4efb0e19a284d6cc97e6d85aa2c81c84f0f2251972f397805572ae2de01dd8&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587474053894119515/waifu-0016b31d14801cbd5d24151b.png?ex=6b3511ec&is=6b33c06c&hm=0bf95bb0149d7a4d5adf3c4de71a10a4ec5af43840ae7824c3c0cd7b3870d9cb&"
   }
 }
