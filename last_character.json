@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Echidna:Re:Zero",
-  "lastName": "Echidna",
-  "index": 84,
+  "lastId": "db:Fran:Final Fantasy XII",
+  "lastName": "Fran",
+  "index": 217,
   "recent": [
+    "db:Fran:Final Fantasy XII",
     "db:Echidna:Re:Zero",
     "db:Ishtar:Fate Series",
     "db:Ultear Milkovich:Fairy Tail",
@@ -36,36 +37,35 @@
     "db:Bulma:Dragon Ball",
     "db:Chun-Li:Street Fighter",
     "db:Princess Zelda:The Legend of Zelda",
-    "db:Misa Amane:Death Note",
-    "db:Scarlet:Nikke"
+    "db:Misa Amane:Death Note"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-28T15:09:31.155Z",
+  "updatedAt": "2026-12-29T01:22:51.616Z",
   "cached": {
     "character": {
-      "name": "Echidna",
-      "source": "Re:Zero",
-      "universe": "ANIME",
+      "name": "Fran",
+      "source": "Final Fantasy XII",
+      "universe": "JRPG",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Echidna:Re:Zero",
-      "nextIndex": 84
+      "globalId": "db:Fran:Final Fantasy XII",
+      "nextIndex": 217
     },
     "meta": {
-      "source": "Re:Zero",
-      "fanbase": 235410,
-      "vibe": "INTENSE",
-      "rating": "ICONIC",
-      "age": "Unknown",
+      "source": "Final Fantasy XII",
+      "fanbase": 218440,
+      "vibe": "DOMINANT",
+      "rating": "POPULAR",
+      "age": "12-13",
       "blood": "Unknown",
-      "bio": "Witch",
-      "description": "Echidna is one of the Witches of Sin, being the Witch of Greed",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129330-ZUtYw4n7N0uH.png"
+      "bio": "Character",
+      "description": "Race: Beastman Species: Black Cat Class: Swordlord Fran is normally stoic and e…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127603-CixEdBk9ItUU.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587125349609898125/waifu-65d2c4edacc381c1bb2e4367.png?ex=6b33cd2a&is=6b327baa&hm=cf3d765e8cdaa5e08931763a7134792ec3d28afc5d582176aee6fa5d076c4594&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587279701653586022/waifu-88031dc10319b9a02b129c86.png?ex=6b345ceb&is=6b330b6b&hm=db4efb0e19a284d6cc97e6d85aa2c81c84f0f2251972f397805572ae2de01dd8&"
   }
 }
