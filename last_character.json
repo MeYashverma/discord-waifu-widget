@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Akeno Himejima:High School DxD",
-  "lastName": "Akeno Himejima",
-  "index": 90,
+  "lastId": "db:Himeno:Chainsaw Man",
+  "lastName": "Himeno",
+  "index": 75,
   "recent": [
+    "db:Himeno:Chainsaw Man",
     "db:Akeno Himejima:High School DxD",
     "db:Miyabi:Zenless Zone Zero",
     "db:Raiden Shogun:Genshin Impact",
@@ -36,15 +37,14 @@
     "db:Soi Fon:Bleach",
     "db:Jewelry Bonney:One Piece",
     "db:Narberal Gamma:Overlord",
-    "db:Marian:Nikke",
-    "db:Rin Tohsaka:Fate/stay night"
+    "db:Marian:Nikke"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-30T13:25:50.797Z",
+  "updatedAt": "2026-12-30T23:32:32.337Z",
   "cached": {
     "character": {
-      "name": "Akeno Himejima",
-      "source": "High School DxD",
+      "name": "Himeno",
+      "source": "Chainsaw Man",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Akeno Himejima:High School DxD",
-      "nextIndex": 90
+      "globalId": "db:Himeno:Chainsaw Man",
+      "nextIndex": 75
     },
     "meta": {
-      "source": "High School DxD",
-      "fanbase": 256833,
-      "vibe": "LOYAL",
-      "rating": "ICONIC",
+      "source": "Chainsaw Man",
+      "fanbase": 474621,
+      "vibe": "ROYAL",
+      "rating": "ELITE",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Devil",
-      "description": "Queen of Rias Gremory's peerage",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51347-YMb9fndAriXd.png"
+      "bio": "Hunter",
+      "description": "Devil Contract: Relatives: A Public Safety Devil Hunter, working under as a mem…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144596-kvL6SD2litJu.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587824035662790676/waifu-ed31759dab8b63ddeb9e7fed.png?ex=6b3657de&is=6b35065e&hm=a57ca49aee221192301581a56175d8293ff00b8e936fc87437771de053af75d2&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587976714456146124/waifu-c687aa74be7d87a8a39652d2.png?ex=6b36e60f&is=6b35948f&hm=a3c897cfe1601910d7286857923c282eca42dbeca0dcf92a34da08807f77259f&"
   }
 }
