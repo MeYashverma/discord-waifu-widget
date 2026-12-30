@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Miyabi:Zenless Zone Zero",
-  "lastName": "Miyabi",
-  "index": 33,
+  "lastId": "db:Akeno Himejima:High School DxD",
+  "lastName": "Akeno Himejima",
+  "index": 90,
   "recent": [
+    "db:Akeno Himejima:High School DxD",
     "db:Miyabi:Zenless Zone Zero",
     "db:Raiden Shogun:Genshin Impact",
     "db:Shalltear Bloodfallen:Overlord",
@@ -36,36 +37,35 @@
     "db:Jewelry Bonney:One Piece",
     "db:Narberal Gamma:Overlord",
     "db:Marian:Nikke",
-    "db:Rin Tohsaka:Fate/stay night",
-    "db:Bulma:Dragon Ball"
+    "db:Rin Tohsaka:Fate/stay night"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-30T04:14:15.168Z",
+  "updatedAt": "2026-12-30T13:25:50.797Z",
   "cached": {
     "character": {
-      "name": "Miyabi",
-      "source": "Zenless Zone Zero",
-      "universe": "GACHA",
+      "name": "Akeno Himejima",
+      "source": "High School DxD",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Miyabi:Zenless Zone Zero",
-      "nextIndex": 33
+      "globalId": "db:Akeno Himejima:High School DxD",
+      "nextIndex": 90
     },
     "meta": {
-      "source": "Zenless Zone Zero",
-      "fanbase": 216366,
-      "vibe": "MYSTERIOUS",
-      "rating": "POPULAR",
+      "source": "High School DxD",
+      "fanbase": 256833,
+      "vibe": "LOYAL",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Student",
-      "description": "Miyabi Serizawa is a college student and actress attending Meiji University, a …",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137324-FXoVrPJmCeRs.png"
+      "bio": "Devil",
+      "description": "Queen of Rias Gremory's peerage",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51347-YMb9fndAriXd.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587685222286098513/waifu-d1a54842432b3a081674589a.png?ex=6b35d696&is=6b348516&hm=1be83564ffc67cfd61f1f38518f6129b45c35c4f34431b3b8145f76aefacb68f&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587824035662790676/waifu-ed31759dab8b63ddeb9e7fed.png?ex=6b3657de&is=6b35065e&hm=a57ca49aee221192301581a56175d8293ff00b8e936fc87437771de053af75d2&"
   }
 }
