@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Raiden Shogun:Genshin Impact",
-  "lastName": "Raiden Shogun",
-  "index": 1,
+  "lastId": "db:Miyabi:Zenless Zone Zero",
+  "lastName": "Miyabi",
+  "index": 33,
   "recent": [
+    "db:Miyabi:Zenless Zone Zero",
     "db:Raiden Shogun:Genshin Impact",
     "db:Shalltear Bloodfallen:Overlord",
     "db:Fran:Final Fantasy XII",
@@ -36,15 +37,14 @@
     "db:Narberal Gamma:Overlord",
     "db:Marian:Nikke",
     "db:Rin Tohsaka:Fate/stay night",
-    "db:Bulma:Dragon Ball",
-    "db:Chun-Li:Street Fighter"
+    "db:Bulma:Dragon Ball"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-29T22:56:54.090Z",
+  "updatedAt": "2026-12-30T04:14:15.168Z",
   "cached": {
     "character": {
-      "name": "Raiden Shogun",
-      "source": "Genshin Impact",
+      "name": "Miyabi",
+      "source": "Zenless Zone Zero",
       "universe": "GACHA",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Raiden Shogun:Genshin Impact",
-      "nextIndex": 1
+      "globalId": "db:Miyabi:Zenless Zone Zero",
+      "nextIndex": 33
     },
     "meta": {
-      "source": "Genshin Impact",
-      "fanbase": 512118,
-      "vibe": "DOMINANT",
-      "rating": "LEGENDARY",
+      "source": "Zenless Zone Zero",
+      "fanbase": 216366,
+      "vibe": "MYSTERIOUS",
+      "rating": "POPULAR",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Archon",
-      "description": "Electro Archon of Inazuma",
-      "image": "https://media.kitsu.app/characters/images/65020/original.jpg"
+      "bio": "Student",
+      "description": "Miyabi Serizawa is a college student and actress attending Meiji University, a …",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137324-FXoVrPJmCeRs.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587605358568804533/waifu-9cb4afa59a848b420bec987d.png?ex=6b358c35&is=6b343ab5&hm=d94859d25989a102cc2214d8a2e50ff019f0a5916c7304411dba5f3d2ff30c5d&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587685222286098513/waifu-d1a54842432b3a081674589a.png?ex=6b35d696&is=6b348516&hm=1be83564ffc67cfd61f1f38518f6129b45c35c4f34431b3b8145f76aefacb68f&"
   }
 }
