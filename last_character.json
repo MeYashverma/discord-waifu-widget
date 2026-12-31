@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Himeno:Chainsaw Man",
-  "lastName": "Himeno",
-  "index": 75,
+  "lastId": "db:Jeanne:Bayonetta",
+  "lastName": "Jeanne",
+  "index": 260,
   "recent": [
+    "db:Jeanne:Bayonetta",
     "db:Himeno:Chainsaw Man",
     "db:Akeno Himejima:High School DxD",
     "db:Miyabi:Zenless Zone Zero",
@@ -36,36 +37,35 @@
     "db:Ravel Phenex:High School DxD",
     "db:Soi Fon:Bleach",
     "db:Jewelry Bonney:One Piece",
-    "db:Narberal Gamma:Overlord",
-    "db:Marian:Nikke"
+    "db:Narberal Gamma:Overlord"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-30T23:32:32.337Z",
+  "updatedAt": "2026-12-31T04:25:06.048Z",
   "cached": {
     "character": {
-      "name": "Himeno",
-      "source": "Chainsaw Man",
-      "universe": "ANIME",
+      "name": "Jeanne",
+      "source": "Bayonetta",
+      "universe": "GAME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Himeno:Chainsaw Man",
-      "nextIndex": 75
+      "globalId": "db:Jeanne:Bayonetta",
+      "nextIndex": 260
     },
     "meta": {
-      "source": "Chainsaw Man",
-      "fanbase": 474621,
-      "vibe": "ROYAL",
-      "rating": "ELITE",
+      "source": "Bayonetta",
+      "fanbase": 231467,
+      "vibe": "CHAOTIC",
+      "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Hunter",
-      "description": "Devil Contract: Relatives: A Public Safety Devil Hunter, working under as a mem…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144596-kvL6SD2litJu.png"
+      "bio": "Character",
+      "description": "Race: Vampire Occupation: Chevalier , Bourreau A vampire who acts as the Cheval…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89836-xLr4mkxojjc3.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1587976714456146124/waifu-c687aa74be7d87a8a39652d2.png?ex=6b36e60f&is=6b35948f&hm=a3c897cfe1601910d7286857923c282eca42dbeca0dcf92a34da08807f77259f&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588050339695689868/waifu-e6045378a725917caf1d2dab.png?ex=6b372aa1&is=6b35d921&hm=5680c8557f774138fc17b6e2fe96f4ed3e2b6448422257844d778d21f8b21348&"
   }
 }
