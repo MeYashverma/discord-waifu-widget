@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jeanne:Bayonetta",
-  "lastName": "Jeanne",
-  "index": 260,
+  "lastId": "db:Ann Takamaki:Persona 5",
+  "lastName": "Ann Takamaki",
+  "index": 224,
   "recent": [
+    "db:Ann Takamaki:Persona 5",
     "db:Jeanne:Bayonetta",
     "db:Himeno:Chainsaw Man",
     "db:Akeno Himejima:High School DxD",
@@ -36,36 +37,35 @@
     "db:Android 18:Dragon Ball Z",
     "db:Ravel Phenex:High School DxD",
     "db:Soi Fon:Bleach",
-    "db:Jewelry Bonney:One Piece",
-    "db:Narberal Gamma:Overlord"
+    "db:Jewelry Bonney:One Piece"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-31T04:25:06.048Z",
+  "updatedAt": "2026-12-31T13:41:30.802Z",
   "cached": {
     "character": {
-      "name": "Jeanne",
-      "source": "Bayonetta",
-      "universe": "GAME",
+      "name": "Ann Takamaki",
+      "source": "Persona 5",
+      "universe": "JRPG",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jeanne:Bayonetta",
-      "nextIndex": 260
+      "globalId": "db:Ann Takamaki:Persona 5",
+      "nextIndex": 224
     },
     "meta": {
-      "source": "Bayonetta",
-      "fanbase": 231467,
-      "vibe": "CHAOTIC",
-      "rating": "ICONIC",
+      "source": "Persona 5",
+      "fanbase": 485480,
+      "vibe": "WHOLESOME",
+      "rating": "ELITE",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "Race: Vampire Occupation: Chevalier , Bourreau A vampire who acts as the Cheval…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89836-xLr4mkxojjc3.png"
+      "bio": "Phantom Thief",
+      "description": "Model and Phantom Thief",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b120335-122Vh3RaM4ZK.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588050339695689868/waifu-e6045378a725917caf1d2dab.png?ex=6b372aa1&is=6b35d921&hm=5680c8557f774138fc17b6e2fe96f4ed3e2b6448422257844d778d21f8b21348&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588190365540945950/waifu-ec6d79612b8aad3332fb6909.png?ex=6b37ad0a&is=6b365b8a&hm=bc0151887e321163a5a2f873c9c36041c78673d7e8718b090cf9ed4847406ba2&"
   }
 }
