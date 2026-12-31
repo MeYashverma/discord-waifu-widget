@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Ann Takamaki:Persona 5",
-  "lastName": "Ann Takamaki",
-  "index": 224,
+  "lastId": "db:Nezuko Kamado:Demon Slayer",
+  "lastName": "Nezuko Kamado",
+  "index": 114,
   "recent": [
+    "db:Nezuko Kamado:Demon Slayer",
     "db:Ann Takamaki:Persona 5",
     "db:Jeanne:Bayonetta",
     "db:Himeno:Chainsaw Man",
@@ -36,36 +37,35 @@
     "db:Ikuno:Darling in the Franxx",
     "db:Android 18:Dragon Ball Z",
     "db:Ravel Phenex:High School DxD",
-    "db:Soi Fon:Bleach",
-    "db:Jewelry Bonney:One Piece"
+    "db:Soi Fon:Bleach"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-31T13:41:30.802Z",
+  "updatedAt": "2026-12-31T22:58:06.086Z",
   "cached": {
     "character": {
-      "name": "Ann Takamaki",
-      "source": "Persona 5",
-      "universe": "JRPG",
+      "name": "Nezuko Kamado",
+      "source": "Demon Slayer",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Ann Takamaki:Persona 5",
-      "nextIndex": 224
+      "globalId": "db:Nezuko Kamado:Demon Slayer",
+      "nextIndex": 114
     },
     "meta": {
-      "source": "Persona 5",
-      "fanbase": 485480,
-      "vibe": "WHOLESOME",
-      "rating": "ELITE",
-      "age": "Unknown",
+      "source": "Demon Slayer",
+      "fanbase": 526835,
+      "vibe": "TSUNDERE",
+      "rating": "LEGENDARY",
+      "age": "12-14",
       "blood": "Unknown",
-      "bio": "Phantom Thief",
-      "description": "Model and Phantom Thief",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b120335-122Vh3RaM4ZK.png"
+      "bio": "Character",
+      "description": "Transformed into a demon and left mute, Nezuko travels with her older brother i…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588190365540945950/waifu-ec6d79612b8aad3332fb6909.png?ex=6b37ad0a&is=6b365b8a&hm=bc0151887e321163a5a2f873c9c36041c78673d7e8718b090cf9ed4847406ba2&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588330436256600094/waifu-2f005d6dec768b3f0a08e1eb.png?ex=6b382f7d&is=6b36ddfd&hm=cd10b1f61a91b0098aa35c63b50654fb3b97af02737088858e2b7847e7a9efde&"
   }
 }
