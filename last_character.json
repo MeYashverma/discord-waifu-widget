@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Nezuko Kamado:Demon Slayer",
-  "lastName": "Nezuko Kamado",
-  "index": 114,
+  "lastId": "db:Jinhsi:Wuthering Waves",
+  "lastName": "Jinhsi",
+  "index": 44,
   "recent": [
+    "db:Jinhsi:Wuthering Waves",
     "db:Nezuko Kamado:Demon Slayer",
     "db:Ann Takamaki:Persona 5",
     "db:Jeanne:Bayonetta",
@@ -36,36 +37,35 @@
     "db:Lucy:Cyberpunk Edgerunners",
     "db:Ikuno:Darling in the Franxx",
     "db:Android 18:Dragon Ball Z",
-    "db:Ravel Phenex:High School DxD",
-    "db:Soi Fon:Bleach"
+    "db:Ravel Phenex:High School DxD"
   ],
   "provider": "database",
-  "updatedAt": "2026-12-31T22:58:06.086Z",
+  "updatedAt": "2027-01-01T04:42:24.895Z",
   "cached": {
     "character": {
-      "name": "Nezuko Kamado",
-      "source": "Demon Slayer",
-      "universe": "ANIME",
+      "name": "Jinhsi",
+      "source": "Wuthering Waves",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Nezuko Kamado:Demon Slayer",
-      "nextIndex": 114
+      "globalId": "db:Jinhsi:Wuthering Waves",
+      "nextIndex": 44
     },
     "meta": {
-      "source": "Demon Slayer",
-      "fanbase": 526835,
-      "vibe": "TSUNDERE",
-      "rating": "LEGENDARY",
-      "age": "12-14",
+      "source": "Wuthering Waves",
+      "fanbase": 240363,
+      "vibe": "DEADLY",
+      "rating": "ICONIC",
+      "age": "Unknown",
       "blood": "Unknown",
       "bio": "Character",
-      "description": "Transformed into a demon and left mute, Nezuko travels with her older brother i…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+      "description": "No biography written",
+      "image": "https://media.kitsu.app/characters/images/15836/original.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588330436256600094/waifu-2f005d6dec768b3f0a08e1eb.png?ex=6b382f7d&is=6b36ddfd&hm=cd10b1f61a91b0098aa35c63b50654fb3b97af02737088858e2b7847e7a9efde&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588417085820633241/waifu-4b07a7a4bad9f23a801fd788.png?ex=6b388030&is=6b372eb0&hm=171f4571744fafe706968276ee74684da747601a1bcca640539cbae2b361f109&"
   }
 }
