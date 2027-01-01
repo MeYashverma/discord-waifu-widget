@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Najenda:Akame ga Kill!",
-  "lastName": "Najenda",
-  "index": 163,
+  "lastId": "db:Kurumi Tokisaki:Date A Live",
+  "lastName": "Kurumi Tokisaki",
+  "index": 97,
   "recent": [
+    "db:Kurumi Tokisaki:Date A Live",
     "db:Najenda:Akame ga Kill!",
     "db:Jinhsi:Wuthering Waves",
     "db:Nezuko Kamado:Demon Slayer",
@@ -36,15 +37,14 @@
     "db:Rosaria:Genshin Impact",
     "db:Navia:Genshin Impact",
     "db:Lucy:Cyberpunk Edgerunners",
-    "db:Ikuno:Darling in the Franxx",
-    "db:Android 18:Dragon Ball Z"
+    "db:Ikuno:Darling in the Franxx"
   ],
   "provider": "database",
-  "updatedAt": "2027-01-01T14:12:34.082Z",
+  "updatedAt": "2027-01-01T23:01:02.332Z",
   "cached": {
     "character": {
-      "name": "Najenda",
-      "source": "Akame ga Kill!",
+      "name": "Kurumi Tokisaki",
+      "source": "Date A Live",
       "universe": "ANIME",
       "image": "",
       "bio": "",
@@ -52,20 +52,20 @@
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Najenda:Akame ga Kill!",
-      "nextIndex": 163
+      "globalId": "db:Kurumi Tokisaki:Date A Live",
+      "nextIndex": 97
     },
     "meta": {
-      "source": "Akame ga Kill!",
-      "fanbase": 256672,
-      "vibe": "INTENSE",
-      "rating": "ICONIC",
-      "age": "Unknown",
+      "source": "Date A Live",
+      "fanbase": 200654,
+      "vibe": "YANDERE",
+      "rating": "POPULAR",
+      "age": "17 (physically)",
       "blood": "Unknown",
-      "bio": "Assassin",
-      "description": "Najenda, also known as The Hunk of the Rebellion is the head of the assassin gr…",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b72267-heLonNDtobAG.png"
+      "bio": "Character",
+      "description": "cm Kurumi is the third spirit who appeared after and",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b70069-DEV7X6o2L7oG.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588560564219674725/waifu-054ff90c1ca63edbc9ce4d2a.png?ex=6b3905d0&is=6b37b450&hm=09aa9bf422cf7844d62f3ab7746c4b2de49ff991251e5b7a111a84c7578ea1fb&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588693561191174278/waifu-44231879409d3a7b6d679658.png?ex=6b3981ad&is=6b38302d&hm=a64ac48c77b5c141acffa6257f302b0803a91d7f6eed46af092ca9e795fb3946&"
   }
 }
