@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Jinhsi:Wuthering Waves",
-  "lastName": "Jinhsi",
-  "index": 44,
+  "lastId": "db:Najenda:Akame ga Kill!",
+  "lastName": "Najenda",
+  "index": 163,
   "recent": [
+    "db:Najenda:Akame ga Kill!",
     "db:Jinhsi:Wuthering Waves",
     "db:Nezuko Kamado:Demon Slayer",
     "db:Ann Takamaki:Persona 5",
@@ -36,36 +37,35 @@
     "db:Navia:Genshin Impact",
     "db:Lucy:Cyberpunk Edgerunners",
     "db:Ikuno:Darling in the Franxx",
-    "db:Android 18:Dragon Ball Z",
-    "db:Ravel Phenex:High School DxD"
+    "db:Android 18:Dragon Ball Z"
   ],
   "provider": "database",
-  "updatedAt": "2027-01-01T04:42:24.895Z",
+  "updatedAt": "2027-01-01T14:12:34.082Z",
   "cached": {
     "character": {
-      "name": "Jinhsi",
-      "source": "Wuthering Waves",
-      "universe": "GACHA",
+      "name": "Najenda",
+      "source": "Akame ga Kill!",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Jinhsi:Wuthering Waves",
-      "nextIndex": 44
+      "globalId": "db:Najenda:Akame ga Kill!",
+      "nextIndex": 163
     },
     "meta": {
-      "source": "Wuthering Waves",
-      "fanbase": 240363,
-      "vibe": "DEADLY",
+      "source": "Akame ga Kill!",
+      "fanbase": 256672,
+      "vibe": "INTENSE",
       "rating": "ICONIC",
       "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "No biography written",
-      "image": "https://media.kitsu.app/characters/images/15836/original.jpg"
+      "bio": "Assassin",
+      "description": "Najenda, also known as The Hunk of the Rebellion is the head of the assassin gr…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b72267-heLonNDtobAG.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588417085820633241/waifu-4b07a7a4bad9f23a801fd788.png?ex=6b388030&is=6b372eb0&hm=171f4571744fafe706968276ee74684da747601a1bcca640539cbae2b361f109&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588560564219674725/waifu-054ff90c1ca63edbc9ce4d2a.png?ex=6b3905d0&is=6b37b450&hm=09aa9bf422cf7844d62f3ab7746c4b2de49ff991251e5b7a111a84c7578ea1fb&"
   }
 }
