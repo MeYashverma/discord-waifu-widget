@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Zani:Wuthering Waves",
-  "lastName": "Zani",
-  "index": 47,
+  "lastId": "db:Wiz:Konosuba",
+  "lastName": "Wiz",
+  "index": 195,
   "recent": [
+    "db:Wiz:Konosuba",
     "db:Zani:Wuthering Waves",
     "db:Kurumi Tokisaki:Date A Live",
     "db:Najenda:Akame ga Kill!",
@@ -36,36 +37,35 @@
     "db:Grace Howard:Zenless Zone Zero",
     "db:Cana Alberona:Fairy Tail",
     "db:Rosaria:Genshin Impact",
-    "db:Navia:Genshin Impact",
-    "db:Lucy:Cyberpunk Edgerunners"
+    "db:Navia:Genshin Impact"
   ],
   "provider": "database",
-  "updatedAt": "2027-01-02T04:08:00.093Z",
+  "updatedAt": "2027-01-02T12:49:36.415Z",
   "cached": {
     "character": {
-      "name": "Zani",
-      "source": "Wuthering Waves",
-      "universe": "GACHA",
+      "name": "Wiz",
+      "source": "Konosuba",
+      "universe": "ANIME",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Zani:Wuthering Waves",
-      "nextIndex": 47
+      "globalId": "db:Wiz:Konosuba",
+      "nextIndex": 195
     },
     "meta": {
-      "source": "Wuthering Waves",
-      "fanbase": 241948,
-      "vibe": "INTENSE",
+      "source": "Konosuba",
+      "fanbase": 263437,
+      "vibe": "LOYAL",
       "rating": "ICONIC",
-      "age": "Unknown",
+      "age": "20",
       "blood": "Unknown",
-      "bio": "Student",
-      "description": "Member of the Misha Academy student council",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b269686-J9uj5fETtsks.png"
+      "bio": "Character",
+      "description": "Wiz is the owner of a famous Magic Item Shop in Axel that has many unsalable it…",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b120655-LfUD7Mb1Mncg.jpg"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588770813144735847/waifu-fad225e96220b0252e2bd585.png?ex=6b39c99f&is=6b38781f&hm=5516a2f119976cdb3417c6bffc89db462a2872ab7cf2b69ed75da132d38c7ab1&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588902077214757055/waifu-052bfd5afd0f7ad3ec140144.png?ex=6b3a43df&is=6b38f25f&hm=a146ecefd6abbad903f4f62f72169238711f499969702d6a420b0a25372dc181&"
   }
 }
