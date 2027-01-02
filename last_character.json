@@ -1,8 +1,9 @@
 {
-  "lastId": "db:Kurumi Tokisaki:Date A Live",
-  "lastName": "Kurumi Tokisaki",
-  "index": 97,
+  "lastId": "db:Zani:Wuthering Waves",
+  "lastName": "Zani",
+  "index": 47,
   "recent": [
+    "db:Zani:Wuthering Waves",
     "db:Kurumi Tokisaki:Date A Live",
     "db:Najenda:Akame ga Kill!",
     "db:Jinhsi:Wuthering Waves",
@@ -36,36 +37,35 @@
     "db:Cana Alberona:Fairy Tail",
     "db:Rosaria:Genshin Impact",
     "db:Navia:Genshin Impact",
-    "db:Lucy:Cyberpunk Edgerunners",
-    "db:Ikuno:Darling in the Franxx"
+    "db:Lucy:Cyberpunk Edgerunners"
   ],
   "provider": "database",
-  "updatedAt": "2027-01-01T23:01:02.332Z",
+  "updatedAt": "2027-01-02T04:08:00.093Z",
   "cached": {
     "character": {
-      "name": "Kurumi Tokisaki",
-      "source": "Date A Live",
-      "universe": "ANIME",
+      "name": "Zani",
+      "source": "Wuthering Waves",
+      "universe": "GACHA",
       "image": "",
       "bio": "",
       "description": "",
       "age": "",
       "blood": "",
       "provider": "database",
-      "globalId": "db:Kurumi Tokisaki:Date A Live",
-      "nextIndex": 97
+      "globalId": "db:Zani:Wuthering Waves",
+      "nextIndex": 47
     },
     "meta": {
-      "source": "Date A Live",
-      "fanbase": 200654,
-      "vibe": "YANDERE",
-      "rating": "POPULAR",
-      "age": "17 (physically)",
+      "source": "Wuthering Waves",
+      "fanbase": 241948,
+      "vibe": "INTENSE",
+      "rating": "ICONIC",
+      "age": "Unknown",
       "blood": "Unknown",
-      "bio": "Character",
-      "description": "cm Kurumi is the third spirit who appeared after and",
-      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b70069-DEV7X6o2L7oG.jpg"
+      "bio": "Student",
+      "description": "Member of the Misha Academy student council",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b269686-J9uj5fETtsks.png"
     },
-    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588693561191174278/waifu-44231879409d3a7b6d679658.png?ex=6b3981ad&is=6b38302d&hm=a64ac48c77b5c141acffa6257f302b0803a91d7f6eed46af092ca9e795fb3946&"
+    "imageUrl": "https://cdn.discordapp.com/attachments/1523415795835732039/1588770813144735847/waifu-fad225e96220b0252e2bd585.png?ex=6b39c99f&is=6b38781f&hm=5516a2f119976cdb3417c6bffc89db462a2872ab7cf2b69ed75da132d38c7ab1&"
   }
 }
